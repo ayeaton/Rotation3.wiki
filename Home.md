@@ -12,3 +12,11 @@ The figure below shows the distribution of active Alu subfamilies.
 Rate of L1 retrotransposition is estimates at 1 new insertion per 140 births. I was wrong. 
 There are three Alu subfamilies. AluJ, AluS and AluY. AluY is the youngest and most active, AluS is the second youngest and is mostly inactive, but there are some elements active in human. 
 ![](Rotation3/alu5aysecondary.png)
+
+The A and B boxes are RNA Pol III internal promoters. Alu utilized SRP9/14 binding to harness LINE1 enzymes.
+
+
+### Elisa Lazzari, Phoebe K. Mondala, Nathaniel Delos Santos, Amber C. Miller, Gabriel Pineda, Qingfei Jiang, Heather Leu, Shawn A. Ali, Anusha-Preethi Ganesan, Christina N. Wu, Caitlin Costello, Mark Minden, Raffaella Chiaramonte, A.  Keith Stewart, Leslie A. Crews & Catriona H. M. Jamieson, Alu-dependent RNA editing of GLI1 promotes malignant regeneration in multiple myeloma, Nature Communications, Volume 8,04 December 2017,doi:10.1038/s41467-017-01890-w 
+
+
+
