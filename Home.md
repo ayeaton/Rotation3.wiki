@@ -1,0 +1,7 @@
+Xuya Wang has taken a proteo - genomic method to study LINE1 in Breast and Ovarian cancer. One of my rotation projects will be to study the transcription of Alu, a SINE. 
+
+Alu Literature Review:
+
+Miriam K. Konkel, Jerilyn A. Walker, Ashley B. Hotard, Megan C. Ranck, Catherine C. Fontenot, Jessica Storer, Chip Stewart, Gabor T. Marth, The 1000 Genomes Consortium, Mark A. Batzer; Sequence Analysis and Characterization of Active Human Alu Subfamilies Based on the 1000 Genomes Pilot Project, Genome Biology and Evolution, Volume 7, Issue 9, 1 September 2015, Pages 2608–2622, https://doi.org/10.1093/gbe/evv167
+
+Retro-transposons are mobile elements in the genome. Long interspersed element 1(LINE1), SVA, and Alu are classes of retrotransposons with non-long terminal repeats (non-LTR). LINE1 elements are autonomous. Alu elements are not autonomous, hijacking LINE1 enzymes to retrotranspose. Though it is non autonomous, Alu elements are the most abundant in the genome. Only the youngest Alu elements retain their activity, the rate of Alu activity is estimated at 1 new insertion every 20 births. 
