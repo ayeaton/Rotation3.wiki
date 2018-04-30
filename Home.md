@@ -11,3 +11,4 @@ The figure below shows the distribution of active Alu subfamilies.
 
 Rate of L1 retrotransposition is estimates at 1 new insertion per 140 births. I was wrong. 
 There are three Alu subfamilies. AluJ, AluS and AluY. AluY is the youngest and most active, AluS is the second youngest and is mostly inactive, but there are some elements active in human. 
+![](Rotation3/alu5aysecondary.png)
