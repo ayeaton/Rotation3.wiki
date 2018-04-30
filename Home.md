@@ -45,7 +45,7 @@ Alu elements unable to retrotranspose may still be transcribed.
 Alu elements are enriched in gene rich areas and G+C rich areas of the genome whereas LINE1 is enriched in gene poor regions. Because Alu elements are found in gene rich elements, they are also often found in mRNA. However, the Alu elements in the mRNA are transcribed by RNA Pol II, not RNA Pol III. Just measuring Alu mRNA, one is likely not measuring functional Alu elements, but Alu within mRNA of a gene. 
 
 Methylation may effect the activity of Alu. 
-Alu may regulate expression post transcriptionally, 
+Alu may regulate expression post transcriptionally by providing poly adenylation sites, and sites for alternative splicing. 
 
 
 
