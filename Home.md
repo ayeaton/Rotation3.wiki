@@ -18,5 +18,18 @@ The A and B boxes are RNA Pol III internal promoters. Alu utilized SRP9/14 bindi
 
 ### Elisa Lazzari, Phoebe K. Mondala, Nathaniel Delos Santos, Amber C. Miller, Gabriel Pineda, Qingfei Jiang, Heather Leu, Shawn A. Ali, Anusha-Preethi Ganesan, Christina N. Wu, Caitlin Costello, Mark Minden, Raffaella Chiaramonte, A.  Keith Stewart, Leslie A. Crews & Catriona H. M. Jamieson, Alu-dependent RNA editing of GLI1 promotes malignant regeneration in multiple myeloma, Nature Communications, Volume 8,04 December 2017,doi:10.1038/s41467-017-01890-w 
 
+### Songmi Kim, Chun-Sung Cho, Kyudong Han, Jungnam Lee, Structural Variation of Alu Element and Human Disease,Genomics Inform. 2016 Sep; 14(3): 70–77,  10.5808/GI.2016.14.3.70
+
+Alu has a dimeric structure, the left and right monomers are related to 7SL RNA. 7SL RNA is signal recognition particle. Transcription of Alu is initiated by the internal RNA Pol II promoters, transcription is ended outside of the Alu sequence, by a T repeat. The inserted Alu has repeats on both sides, called target side duplications. 
+
+Alu appeared in primates 65 million years ago. There was a burst of Alu activity 40 million year ago. 
+
+Alu subfamilies are differentiated from each other by 18 diagnostic nucleotides. 
+
+### Prescott Deininger, Alu elements: know the SINEs, Genome Biol. 2011; 12(12): 236.,10.1186/gb-2011-12-12-236
+
+Alu elements are primate specific 
+
+
 
 
