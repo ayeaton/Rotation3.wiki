@@ -28,7 +28,24 @@ Alu subfamilies are differentiated from each other by 18 diagnostic nucleotides.
 
 ### Prescott Deininger, Alu elements: know the SINEs, Genome Biol. 2011; 12(12): 236.,10.1186/gb-2011-12-12-236
 
-Alu elements are primate specific 
+Alu elements are primate specific. 
+
+Alu elements can effect poly adenylation, splicing, and ADAR editing. 
+
+Alu depends on LINE1 ORF2p only. LINE1 depends on both ORF1p and ORF2p. 
+
+Alu RNA can retrotranspose quickly after the RNA is created. Conversly, it takes LINE1 24 hours to retrotranspose after transcription. 
+
+APOBEC3 proteins effect LINE1 and Alu is different ways. 
+
+Alu encodes the poly A tail whereas LINE1 requires pos transcriptional poly adenylation. 
+
+Alu elements unable to retrotranspose may still be transcribed. 
+
+Alu elements are enriched in gene rich areas and G+C rich areas of the genome whereas LINE1 is enriched in gene poor regions. Because Alu elements are found in gene rich elements, they are also often found in mRNA. However, the Alu elements in the mRNA are transcribed by RNA Pol II, not RNA Pol III. Just measuring Alu mRNA, one is likely not measuring functional Alu elements, but Alu within mRNA of a gene. 
+
+Methylation may effect the activity of Alu. 
+Alu may regulate expression post transcriptionally, 
 
 
 
