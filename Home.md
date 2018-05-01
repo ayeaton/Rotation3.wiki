@@ -49,7 +49,12 @@ Alu may regulate expression post transcriptionally by providing poly adenylation
 
 ### Li-ChuanCheng, Tun-Wen Pai, Lih-Ann Li, Regulation of human CYP11B1 and CYP11B2 promoters by transposable elements and conserved cis elements, Steroids, Volume 77, Issues 1–2, January 2012, Pages 100-109, https://doi.org/10.1016/j.steroids.2011.10.010
 
-This is where I got the A and B box informations. 
+This is where I got some information about A and B boxes.
+
+### Dong Gui Hu, Robyn Meech, Lu Lu, Ross A. McKinnon and Peter I. Mackenzie, Polymorphisms and Haplotypes of the UDP-Glucuronosyltransferase 2B7 Gene Promoter, Drug Metabolism and Disposition May 2014, 42 (5) 854-862; DOI: https://doi.org/10.1124/dmd.113.056630 
+
+This is where I got information about the A and B boxes, special to AluY. 
+
 
 
 
