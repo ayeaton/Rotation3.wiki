@@ -47,6 +47,10 @@ Alu elements are enriched in gene rich areas and G+C rich areas of the genome wh
 Methylation may effect the activity of Alu. 
 Alu may regulate expression post transcriptionally by providing poly adenylation sites, and sites for alternative splicing. 
 
+### Li-ChuanCheng, Tun-Wen Pai, Lih-Ann Li, Regulation of human CYP11B1 and CYP11B2 promoters by transposable elements and conserved cis elements, Steroids, Volume 77, Issues 1–2, January 2012, Pages 100-109, https://doi.org/10.1016/j.steroids.2011.10.010
+
+This is where I got the A and B box informations. 
+
 
 
 
