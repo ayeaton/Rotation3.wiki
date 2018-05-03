@@ -59,5 +59,10 @@ https://genome.cshlp.org/content/10/10/1485.full#T2
 
 Where I got the data about AluYa5
 
+Batzer MA, Deininger PLAlu repeats and human genomic diversity. Nat Rev Genet 3: 370-380
+
+
+where I got AluYa5 and yb8
+
 
 
