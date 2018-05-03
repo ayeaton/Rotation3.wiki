@@ -55,7 +55,9 @@ This is where I got some information about A and B boxes.
 
 This is where I got information about the A and B boxes, special to AluY. 
 
+https://genome.cshlp.org/content/10/10/1485.full#T2 
 
+Where I got the data about AluYa5
 
 
 
