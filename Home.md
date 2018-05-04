@@ -62,7 +62,7 @@ Where I got the data about AluYa5
 Batzer MA, Deininger PLAlu repeats and human genomic diversity. Nat Rev Genet 3: 370-380
 
 
-where I got AluYa5 and yb8
+where I got AluYa5 and yb8. The Sequence of AluY is one One/Two Cs off from mine that I got from above. BAsically an change from G to C was annotated as occuring 3/4 base pairs away from the G to C change in the sequence above. Im using hte sequence above. 
 
 
 
