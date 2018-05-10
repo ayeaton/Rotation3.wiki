@@ -179,3 +179,6 @@ TCVADESAENCDK   57.02147@C2,57.02147@C11,144.10207@K13,144.10207@T1,0.98402@N10,
 ``` 
 The file tells you the peptide, the modification on the peptide, the charge of the peptide, the intensity of the peptide and protein name. This name is weird apparently, and must be fixed in a next step
 
+**I run Xuya's mgf_select_reporter.pl**
+
+mgf_select_reporter.pl  reads in the mgf files. It looks like it gets global statistics of the data but I'm not sure how it ties in to the big picture yet. 
