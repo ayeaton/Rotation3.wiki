@@ -1,3 +1,4 @@
+These are all Xuya Wang's scripts# 
 **I started with BAM files**
 
 BAM files are binary versions of SAM files. SAM files are tab delimited files that store nucleotide sequence alignments. 
