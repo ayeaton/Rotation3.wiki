@@ -177,5 +177,5 @@ TCVADESAENCDK   57.02147@C2,57.02147@C11,144.10207@K13,144.10207@T1,0.98402@N10,
 TCVADESAENCDK   57.02147@C2,57.02147@C11,144.10207@K13,144.10207@T1,    2       1.6e-06 2626    2570395.78276886        ENSP00000422784,ENSP00000295897,sp_ALBU_HUMAN_,ENSP00000392541
 TCVADESAENCDK   57.02147@C2,57.02147@C11,144.10207@K13,144.10207@T1,0.98402@N10,        3       2.5e-05 2168    691830.970918936        ENSP00000422784,ENSP00000295897,sp_ALBU_HUMAN_,ENSP00000392541
 ``` 
-
+The file tells you the peptide, the modification on the peptide, the charge of the peptide, the intensity of the peptide and protein name. This name is weird apparently, and must be fixed in a next step
 
