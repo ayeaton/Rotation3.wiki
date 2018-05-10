@@ -61,11 +61,41 @@ Alu doesn't have any protein coding mRNA, but it has functional regions that I a
 ```bash
 module load star/2.4.5a
 toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
-star_index_path=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/star_index_line1
+star_index_path=/ifs/data/proteomics/projects/Anna/Retrotransp-transcription/star_ind/AluY/star_ind
 sample=$1
 path=$2
 fastq=$3
 outputpath=$4
 
 $toolpath/STAR --genomeDir $star_index_path --readFilesIn $fastq --runThreadN 4 --outFilterMultimapScoreRange 1 --outFilterMultimapNmax 20 --outFilterMismatchNmax 10 --alignIntronMax 500000 --alignMatesGapMax 1000000 --sjdbScore 2 --alignSJDBoverhangMin 1 --genomeLoad NoSharedMemory --readFilesCommand cat --outFilterMatchNminOverLread 0.33 --outFilterScoreMinOverLread 0.33 --sjdbOverhang 100 --outSAMstrandField intronMotif --outSAMtype None --outSAMmode None  --outFileNamePrefix $outputpath
+```
+
+**Generate genome from the Alu**
+
+```bash
+module load star/2.4.5a
+toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
+star_index_path=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/star_index_line1
+sample=$1
+path=$2
+outputpath=$3
+reference=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/bowtie2_line1_index/genome.fa
+
+$toolpath/STAR --runMode genomeGenerate --genomeDir $outputpath --genomeFastaFiles $reference --sjdbOverhang 100 --runThreadN 2 --sjdbFileChrStartEnd $path/REALIGN.BAM.L1Hs.noSplicing.Star/$1/$1.SJ.out.tab
+```
+
+
+**Map to genome**
+
+```bash
+module load star/2.4.5a
+toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
+star_index_path=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/star_index_line1
+sample=$1
+path=$2
+outputpath=$3
+fastq=$4
+
+$toolpath/STAR --genomeDir $outputpath --readFilesIn $fastq --runThreadN 2 --outFilterMultimapScoreRange 1 --outFilterMultimapNmax 20 --outFilterMismatchNmax 1 --alignIntronMax 500000 --alignMatesGapMax 1000000 --sjdbScore 2 --alignSJDBoverhangMin 1 --genomeLoad NoSharedMemory --limitBAMsortRAM 0 --readFilesCommand cat --outFilterMatchNminOverLread 0.33 --outFilterScoreMinOverLread 0.33 --sjdbOverhang 100 --outSAMstrandField intronMotif --outSAMattributes NH HI NM MD AS XS --outSAMunmapped Within --outSAMtype BAM SortedByCoordinate --outSAMheaderHD @HD VN:1.4 --outFileNamePrefix $outputpath/$sample.
+
 ```
