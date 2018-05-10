@@ -4,7 +4,11 @@ I decided to look at the microbiome of Ovarian, Breast, and Colon cancer for one
 
 Briefly, I (or Cooper) take the fastq files of raw sequencing reads (these samples are from the TCGA and I believe are matched to CPTAC samples) and use the biobakery pipeline. The biobakery pipeline aligns the reads to the human genome, and throws those reads out. Then the pipeline attempts to identify Taxa (Bacterial or Viral) from the reads that are left. 
 
+The output from biobakery is a list of proteins that did not map to Human. These proteins are annotated with the taxa that they probably come from. In the first run, There were only 3 proteins that mapped to a taxa. Each protein mapped to a different taxa, and the taxa were all viral. The rest of the output was proteins with unidentified classification. When we looked these proteins up, they aren't specifically bacterial or viral, they are found in many other organisms. When we search these proteins, the experiments that resulted in their identification is often mammalian. 
 
+I query the proteomic dataset using the taxa and proteins from the biobakery pipeline, as well as taxa shown to be relevant to ovarian (or breast of colon) in the literature. 
+
+### Methods
 I am using Proteomics data from Ovarian cancer. The data was made available by the [CPTAC](https://cptac-data-portal.georgetown.edu/cptac/s/S020) consortium. The data was in mgf (mascot generic format) where each MS/MS dataset is a pair of mass and intensity values. [Here](http://www.matrixscience.com/help/data_file_help.html)
 
 In each file, there are 4 samples because the Mass spec was done with iTRAQ4. Each sample was labelled with a unique identifier and run through the mass spec. 
