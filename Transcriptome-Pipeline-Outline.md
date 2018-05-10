@@ -41,3 +41,15 @@ sampleprefix=$(echo $bamfile | rev | cut -d'/' -f1 | rev)
 samtools fastq $bamfile > $outputfolder/$sampleprefix.fastq
 ```
 
+**I will be using STAR to align the reads, so I created an index file for the Alu reads**
+
+```bash
+module load star/2.4.5a
+toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
+star_index_path=$1
+line1_fasta=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/bowtie2_line1_index/genome.fa
+line1_gtf=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/line1_annotation/genes.gtf
+
+$toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFastaFiles $line1_fasta --sjdbOverhang 100 --sjdbGTFfile $line1_gtf --runThreadN 8
+```
+
