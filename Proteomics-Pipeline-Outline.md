@@ -1,1 +1,1 @@
-Here is where I talk about what X tandem does and what Xuyas code does
+I am using Proteomics data from Ovarian cancer. The data was made available by the [CPTAC](https://cptac-data-portal.georgetown.edu/cptac/s/S020) consortium. 
