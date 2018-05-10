@@ -4,6 +4,7 @@ In each file, there are 4 samples because the Mass spec was done with iTRAQ4. Ea
 
 
 **I start with mgf files**
+
 There are many mgf files for each sample, for different fractionations. The mgf files have many inputs that look like this:
 
 ```
@@ -78,10 +79,65 @@ CHARGE=2+
 897.2261353 575.5635375977
 END IONS
 ```
+Xuya has a code called qsub_xtandem.pl. I don't understand all of it, but I presume it runs all of the mgf files for each sample to Xtandem, given a set of parameters. 
 
+Out from Xtandem comes a directory that in my case is called ensemble_human_###_date. Within this directory is an input.xml file  and data_t.xml for each mgf file. These XML files look like this (they also follow the BIOML format): 
+input xml 
 
+```
+<?xml version="1.0"?>
+<bioml>
+        <note type="input" label="list path, default parameters">/ifs/data/proteomics/projects/Anna/CPTAC/databases/default_input.xml</note>
+        <note type="input" label="list path, taxonomy information">/ifs/data/proteomics/projects/Anna/CPTAC/databases/taxonomy.xml</note>
+        <note type="input" label="spectrum, fragment monoisotopic mass error">20</note>
+        <note type="input" label="spectrum, parent monoisotopic mass error plus">20</note>
+        <note type="input" label="spectrum, parent monoisotopic mass error minus">20</note>
+        <note type="input" label="spectrum, parent monoisotopic mass isotope error">yes</note>
+        <note type="input" label="spectrum, fragment monoisotopic mass error units">ppm</note>
+        <note type="input" label="spectrum, parent monoisotopic mass error units">ppm</note>
+        <note type="input" label="spectrum, fragment mass type">monoisotopic</note>
+                <note type="input" label="residue, modification mass">57.021464@C,57.021464@U,144.102063@[,144.102063@K</note>
+        <note type="input" label="residue, potential modification mass">15.994915@M</note>
 
+        <note type="input" label="protein, taxon">ensembl_human_37_70_orf0_orf1_orf2_pipeline</note>
+        <note type="input" label="spectrum, path">../TCGA_114C_13-1409-01A-01_24-1416-01A-01_29-1769-01A-01_W_JHUZ_20130522_F23.mgf</note>
+        <note type="input" label="output, path">TCGA_114C_13-1409-01A-01_24-1416-01A-01_29-1769-01A-01_W_JHUZ_20130522_F23.xml</note>
+</bioml>
+```
 
+data_t.xml
+
+```
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="tandem-style.xsl"?>
+<bioml xmlns:GAML="http://www.bioml.com/gaml/" label="models from '../TCGA_114C_13-1409-01A-01_24-1416-01A-01_29-1769-01A-01_W_JHUZ_20130522_F23.mgf'">
+<group id="3920" mh="1239.642626" z="2" rt="1249.6" expect="5.9e-06" label="ENSP00000422784 albumin [Source:HGNC Symbol;Acc:399] (MAP:chr4:74270044+ 79,58,133,212,133,98,130,215,133,98,139,224,133,30,..." type="model" sumI="5.67" maxI="44201.8" fI="442.018" act="0" >
+<protein expect="-455.5" id="3920.1" uid="203391" label="ENSP00000422784 albumin [Source:HGNC Symbol;Acc:399] (MAP:chr4:74270044+ 79,58,133,212,133,98,130,215,133,98,139,224,133,30,..." sumI="7.83" >
+<note label="description">ENSP00000422784 albumin [Source:HGNC Symbol;Acc:399] (MAP:chr4:74270044+ 79,58,133,212,133,98,130,215,133,98,139,224,133,30, 0,788,2301,4266,5027,5984,7668,9092,10707,11928,13203,13760,15179,16764,)</note>
+<file type="peptide" URL="/ifs/data/proteomics/tcga/databases/ensembl_human_37.70/proteome.fasta"/>
+<peptide start="1" end="604">
+        MKWVTFISLL FLFSSAYSRG VFRRDAHKSE VAHRFKDLGE ENFKALVLIA
+        FAQYLQQCPF EDHVKLVNEV TEFAKTCVAD ESAENCDKSL HTLFGDKLCT
+        VATLRETYGE MADCCAKQEP ERNECFLQHK DDNPNLPRLV RPEVDVMCTA
+        FHDNEETFLK KYLYEIARRH PYFYAPELLF FAKRYKAAFT ECCQAADKAA
+        CLLPKLDELR DEGKASSAKQ RLKCASLQKF GERAFKAWAV ARLSQRFPKA
+        EFAEVSKLVT DLTKVHTECC HGDLLECADD RADLAKYICE NQDSISSKLK
+        ECCEKPLLEK SHCIAEVEND EMPADLPSLA ADFVESKDVC KNYAEAKDVF
+        LGMFLYEYAR RHPDYSVVLL LRLAKTYETT LEKCCAAADP HECYAKVFDE
+        FKPLVEEPQN LIKQNCELFE QLGEYKFQNA LLVRYTKKVP QVSTPTLVEV
+        SRNLGKVGSK CCKHPEAKRM PCAEDYLSVV LNQLCVLHEK TPVSDRVTKC
+        CTESLVNRRP CFSALEVDET YVPKEFNAET FTFHADICTL SEKERQIKKQ
+        TALVELVKHK PKATKEQLKA VMDDFAAFVE KCCKADDKET CFAEEPTMRI
+        RERK
+<domain id="3920.1.1" start="37" end="44" expect="5.9e-06" mh="1239.6459" delta="-0.0033" hyperscore="43.1" nextscore="24.6" y_score="12.6" y_ions="7" b_score="11.9" b_ions="7" pre="HRFK" post="ALVL" seq="DLGEENFK" missed_cleavages="0">
+<aa type="K" at="44" modified="144.10207" />
+<aa type="D" at="37" modified="144.10207" />
+</domain>
+</peptide>
+</protein>
+```
+
+at the end of the file, the group is closed as well </group>
 
 
 
