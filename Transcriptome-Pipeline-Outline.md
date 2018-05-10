@@ -49,9 +49,23 @@ samtools fastq $bamfile > $outputfolder/$sampleprefix.fastq
 module load star/2.4.5a
 toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
 star_index_path=$1
-line1_fasta=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/bowtie2_line1_index/genome.fa
-line1_gtf=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/line1_annotation/genes.gtf
+line1_fasta=/ifs/home/ay1392/ROT3/aluY.fa
+line1_gtf=/ifs/home/ay1392/ROT3/aluY.gtf
 
 $toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFastaFiles $line1_fasta --sjdbOverhang 100 --sjdbGTFfile $line1_gtf --runThreadN 8
 ```
 
+**Get splice junctions of the Alu**
+Alu doesn't have any protein coding mRNA, but it has functional regions that I annotated as exons. 
+
+```bash
+module load star/2.4.5a
+toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
+star_index_path=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/star_index_line1
+sample=$1
+path=$2
+fastq=$3
+outputpath=$4
+
+$toolpath/STAR --genomeDir $star_index_path --readFilesIn $fastq --runThreadN 4 --outFilterMultimapScoreRange 1 --outFilterMultimapNmax 20 --outFilterMismatchNmax 10 --alignIntronMax 500000 --alignMatesGapMax 1000000 --sjdbScore 2 --alignSJDBoverhangMin 1 --genomeLoad NoSharedMemory --readFilesCommand cat --outFilterMatchNminOverLread 0.33 --outFilterScoreMinOverLread 0.33 --sjdbOverhang 100 --outSAMstrandField intronMotif --outSAMtype None --outSAMmode None  --outFileNamePrefix $outputpath
+```
