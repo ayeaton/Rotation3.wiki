@@ -8,7 +8,8 @@ samtools is a program that deals with SAM and BAM files.
 
 **I used Zuojian's pipeline to extract reads that mapped to the regions in the bed file above**
 
-`module load samtools
+```bash
+module load samtools
 module load java/1.8
 module load jre/1.8
 
@@ -30,4 +31,4 @@ if [ $? == 0 ]; then
 else 
   echo 'failed-run'
 fi
-`
+```
