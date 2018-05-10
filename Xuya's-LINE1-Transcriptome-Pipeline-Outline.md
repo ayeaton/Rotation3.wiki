@@ -56,6 +56,7 @@ $toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFas
 ```
 
 **Get splice junctions of the Alu**
+
 Alu doesn't have any protein coding mRNA, but it has functional regions that I annotated as exons. 
 
 ```bash
