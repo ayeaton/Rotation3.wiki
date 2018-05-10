@@ -75,7 +75,7 @@ $toolpath/STAR --genomeDir $star_index_path --readFilesIn $fastq --runThreadN 4 
 ```bash
 module load star/2.4.5a
 toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
-star_index_path=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/star_index_line1
+star_index_path=/ifs/data/proteomics/projects/Anna/Retrotransp-transcription/star_ind/AluY/star_ind
 sample=$1
 path=$2
 outputpath=$3
@@ -90,7 +90,7 @@ $toolpath/STAR --runMode genomeGenerate --genomeDir $outputpath --genomeFastaFil
 ```bash
 module load star/2.4.5a
 toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
-star_index_path=/ifs/data/proteomics/projects/Xuya/TCGA_RNASeq/star_index_line1
+star_index_path=/ifs/data/proteomics/projects/Anna/Retrotransp-transcription/star_ind/AluY/star_ind
 sample=$1
 path=$2
 outputpath=$3
@@ -98,4 +98,17 @@ fastq=$4
 
 $toolpath/STAR --genomeDir $outputpath --readFilesIn $fastq --runThreadN 2 --outFilterMultimapScoreRange 1 --outFilterMultimapNmax 20 --outFilterMismatchNmax 1 --alignIntronMax 500000 --alignMatesGapMax 1000000 --sjdbScore 2 --alignSJDBoverhangMin 1 --genomeLoad NoSharedMemory --limitBAMsortRAM 0 --readFilesCommand cat --outFilterMatchNminOverLread 0.33 --outFilterScoreMinOverLread 0.33 --sjdbOverhang 100 --outSAMstrandField intronMotif --outSAMattributes NH HI NM MD AS XS --outSAMunmapped Within --outSAMtype BAM SortedByCoordinate --outSAMheaderHD @HD VN:1.4 --outFileNamePrefix $outputpath/$sample.
 
+```
+
+**Count transcripts that aligned**
+
+```bash
+module load samtools
+module load igenomes
+inputbam=$1  ##input bam is the realigned LINE1 BAM
+path=$2
+gtf=/ifs/home/ay1392/ROT3/aluY.gtf
+
+samtools view -F 4 $inputbam | htseq-count -m intersection-nonempty -i gene_id -r pos -s no - $gtf >$path/HTSeqCount_line1/$sample.line1.htseq.counts
+echo $sample
 ```
