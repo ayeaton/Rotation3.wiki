@@ -1,3 +1,10 @@
+### Background
+
+I decided to look at the microbiome of Ovarian, Breast, and Colon cancer for one of my rotation projects. I wanted to be exposed to some proteogenomic analysis and this is what I came up with. 
+
+Briefly, I (or Cooper) take the fastq files of raw sequencing reads (these samples are from the TCGA and I believe are matched to CPTAC samples) and use the biobakery pipeline. The biobakery pipeline aligns the reads to the human genome, and throws those reads out. Then the pipeline attempts to identify Taxa (Bacterial or Viral) from the reads that are left. 
+
+
 I am using Proteomics data from Ovarian cancer. The data was made available by the [CPTAC](https://cptac-data-portal.georgetown.edu/cptac/s/S020) consortium. The data was in mgf (mascot generic format) where each MS/MS dataset is a pair of mass and intensity values. [Here](http://www.matrixscience.com/help/data_file_help.html)
 
 In each file, there are 4 samples because the Mass spec was done with iTRAQ4. Each sample was labelled with a unique identifier and run through the mass spec. 
