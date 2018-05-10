@@ -32,9 +32,9 @@ else
   echo 'failed-run'
 fi
 ```
-The output is ***.sorted.bam
+The output is --.sorted.bam
 
-**Take these ***.sorted.bam files and convert them to fast q files**
+**Take these --.sorted.bam files and convert them to fast q files**
 
 ```bash
 sampleprefix=$(echo $bamfile | rev | cut -d'/' -f1 | rev)
