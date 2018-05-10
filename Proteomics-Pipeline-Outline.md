@@ -2,4 +2,8 @@ I am using Proteomics data from Ovarian cancer. The data was made available by t
 
 In each file, there are 4 samples because the Mass spec was done with iTRAQ4. Each sample was labelled with a unique identifier and run through the mass spec. 
 
-I used X!Tandem to analyze the mgf files. 
+I used X!Tandem to analyze the mgf files. The output is an XML file. I then use Xuya's code to parse through the output of X!Tandem. 
+
+XML stands for eXtensible Markup Language. 
+
+I identify the proteins in the MS/MS, and then change the naming. Then I quantify the MS/MS and then merge with the identified proteins. 
