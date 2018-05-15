@@ -181,4 +181,18 @@ The file tells you the peptide, the modification on the peptide, the charge of t
 
 **I run Xuya's mgf_select_reporter.pl**
 
-mgf_select_reporter.pl  reads in the mgf files. It looks like it gets global statistics of the data but I'm not sure how it ties in to the big picture yet. 
+mgf_select_reporter.pl  reads in the mgf files and parses through them. The script creates several directories; merged-d20-iTRAQ-1000-2, not-selected-d20-iTRAQ-1000-2 , and selected-d20-iTRAQ-1000-2. I've only been using the outputs in merged-d20-iTRAQ-1000-2. There is a file called merged_selected.txt that looks like this:
+
+
+```
+filename        scan    rt      MS1_intensity   iTRAQ-114       iTRAQ-115       iTRAQ-116       iTRAQ-117       iTRAQ-sum
+TCGA_114C_25-1313-01A-01_29-1766-01A-01_24-2261-01A-01_W_JHUZ_20130625_F19.mgf  573     356.271 14363.8291015625        0.110054900640543       0.397564655206395       0.285031039000856       0.207349405152206       14555.8588867188
+TCGA_114C_25-1313-01A-01_29-1766-01A-01_24-2261-01A-01_W_JHUZ_20130625_F19.mgf  577     357.336 7698.1396484375 0.102529710405311       0.170334016231757       0.297585751151187       0.429550522211746       10134.8922119142
+TCGA_114C_25-1313-01A-01_29-1766-01A-01_24-2261-01A-01_W_JHUZ_20130625_F19.mgf  583     359.343 27611.599609375 0.105126721896316       0.476757679542842       0.251512216122636       0.166603382438206       10681.724609375
+TCGA_114C_25-1313-01A-01_29-1766-01A-01_24-2261-01A-01_W_JHUZ_20130625_F19.mgf  586     360.082 13005.4853515625        0.129137605348887       0.291085048610139       0.303298841147783       0.276478504893191       46434.6005859375
+TCGA_114C_25-1313-01A-01_29-1766-01A-01_24-2261-01A-01_W_JHUZ_20130625_F19.mgf  589     360.88  8084.03271484375        0.206743890542326       0.334915989210015       0.238396189267582       0.219943930980078       18585.666015625
+```
+
+**I run Xuya's combine.identify.quant.R code**
+
+I use 
