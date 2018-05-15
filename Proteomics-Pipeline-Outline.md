@@ -95,6 +95,8 @@ END IONS
 
 Xuya has a code called qsub_xtandem.pl. I don't understand all of it, but I presume it runs all of the mgf files for each sample to Xtandem, given a set of parameters. 
 
+XTandem is used to find the identity of the peptides in the MS/MS data. 
+
 Out from Xtandem comes a directory that in my case is called ensemble_human_###_date. Within this directory is an input.xml file  and data_t.xml for each mgf file. These XML files look like this (they also follow the BIOML format): 
 input xml 
 
@@ -179,9 +181,9 @@ TCVADESAENCDK   57.02147@C2,57.02147@C11,144.10207@K13,144.10207@T1,0.98402@N10,
 ``` 
 The file tells you the peptide, the modification on the peptide, the charge of the peptide, the intensity of the peptide and protein name. This name is weird apparently, and must be fixed in a next step
 
-**I run Xuya's mgf_select_reporter.pl**
+**I parse through the mgf files**
 
-mgf_select_reporter.pl  reads in the mgf files and parses through them. The script creates several directories; merged-d20-iTRAQ-1000-2, not-selected-d20-iTRAQ-1000-2 , and selected-d20-iTRAQ-1000-2. I've only been using the outputs in merged-d20-iTRAQ-1000-2. There is a file called merged_selected.txt that looks like this:
+Xuya's mgf_select_reporter.pl  reads in the mgf files and parses through them. The script creates several directories; merged-d20-iTRAQ-1000-2, not-selected-d20-iTRAQ-1000-2 , and selected-d20-iTRAQ-1000-2. I've only been using the outputs in merged-d20-iTRAQ-1000-2. There is a file called merged_selected.txt that looks like this:
 
 
 ```
@@ -193,6 +195,22 @@ TCGA_114C_25-1313-01A-01_29-1766-01A-01_24-2261-01A-01_W_JHUZ_20130625_F19.mgf  
 TCGA_114C_25-1313-01A-01_29-1766-01A-01_24-2261-01A-01_W_JHUZ_20130625_F19.mgf  589     360.88  8084.03271484375        0.206743890542326       0.334915989210015       0.238396189267582       0.219943930980078       18585.666015625
 ```
 
-**I run Xuya's combine.identify.quant.R code**
+**I combine the identities of the peptides from Xtandem to the quantities of the peptides from mgf_select_reporter.pl**
 
-I use 
+Using Xuya's combine.ident.quant.R, the two files are merged on filename and scan. Then each iTrack track is multiplied by the iTrack.sum, to produce a final output. 
+For each fractionation, there is an output file that looks like this:
+
+```
+charge  scan    filename        e_value start_aa        seq     mods    protein RI@114.1112     RI@115.1083     RI@116.1116     RI@117.1150
+3       10004   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      2.9e-05 NA      NVFHAFITIGK     144.10207@K11,144.10207@N1,     sp_Q3KQZ1_S2535_HUMAN,ENSP00000464191,ENSP00000464307,ENSP00000462395,ENSP00000464231   31723.426       24598.854       21960.717       30630.148
+2       10007   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      1.9e-09 NA      NQALFPACVLK     57.02147@C8,144.10207@K11,144.10207@N1, tr|F1T0B3|F1T0B3_HUMAN,sp_Q92499_DDX1_HUMAN,ENSP00000370745     79414.383       59058.637       90970.43        67328.266
+3       10008   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      0.00047 NA      DFNMPLTISSLK    144.10207@K12,144.10207@D1,15.99492@M4, sp_Q96HC4_PDLI5_HUMAN,ENSP00000424297,ENSP00000398469,ENSP00000321746,ENSP00000424360,ENSP00000426804,ENSP00000401579,ENSP00000439795,ENSP00000322021   24324.619       19841.656       25421.787       17448.627
+2       10009   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      4.2e-13 NA      LPFTDTEQECLVK   57.02147@C10,144.10207@K13,144.10207@L1,        ENSP00000355465,ENSP00000375705,ENSP00000355464 20550.361       19848.512       31100.467       15449.472
+3       10010   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      5.2e-07 NA      ALEYIPNNAYLHCQIGCCYR    57.02147@C13,57.02147@C17,57.02147@C18,144.10207@A1,    ENSP00000360891 11226.276       11355.151       20076.563       4681.789
+3       10011   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      6.5e-13 NA      QEEESLGQVTDQVEVNAQNSVPDEEAK     144.10207@K27,144.10207@Q1,     ENSP00000407522,ENSP00000354826,ENSP00000411476,ENSP00000398826,ENSP00000393621,ENSP00000355000,ENSP00000445641,ENSP00000419673,ENSP00000376826,ENSP00000395710,ENSP00000390926 1329.161        1367.073        1405.859        1037.083
+2       10014   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      3.1e-12 NA      LSFQHDPETSVLVLR 144.10207@L1,   sp_Q14697_GANAB_HUMAN,ENSP00000349053,ENSP00000340466,tr|E9PKU7|E9PKU7_HUMAN,ENSP00000442962,ENSP00000435306    19304.418       16149.058       22564.336       13142.682
+3       10016   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      1e-15   NA      KDLYANTVLSGGTTMYPGIADR  144.10207@K1,144.10207@K1,      tr|L9L479|L9L479_TUPCH,sp_P63261_ACTG_HUMAN,ENSP00000331514,ENSP00000349960,ENSP00000460472,sp_P84856_ACTB_CHLPG,sp_P10987_ACT1_DROME   5689.923        5681.803        5177.868        5156.964
+3       10018   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      3.1e-08 NA      LSFQHDPETSVLVLR 144.10207@L1,   sp_Q14697_GANAB_HUMAN,ENSP00000349053,ENSP00000340466,tr|E9PKU7|E9PKU7_HUMAN,ENSP00000442962,ENSP00000435306    627294.875      405045.062      656928.625      427210.562
+3       10019   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      1e-15   NA      ISNTAISISDHTALAQFCK     57.02147@C18,144.10207@K19,144.10207@I1,        sp_P22102_PUR2_HUMAN,tr|F8WD69|F8WD69_HUMAN     109931.109      59218.34        96479.875       52719.414
+
+```
