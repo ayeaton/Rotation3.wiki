@@ -214,3 +214,11 @@ charge  scan    filename        e_value start_aa        seq     mods    protein 
 3       10019   TCGA_114C_25-2399-01A-01_29-1698-01A-01_09-2056-01B-01_W_JHUZ_20130228_f10      1e-15   NA      ISNTAISISDHTALAQFCK     57.02147@C18,144.10207@K19,144.10207@I1,        sp_P22102_PUR2_HUMAN,tr|F8WD69|F8WD69_HUMAN     109931.109      59218.34        96479.875       52719.414
 
 ```
+
+**I combined the fractions together**
+
+I combined outputs (like that above) for each fraction into one file called allfraction.TCGA*.txt
+
+**I used pgx to assign protein identities**
+
+Xuya's pgx_assign_protein.sh ran multiple .py files that leveraged pgx to assign protein IDs. 
