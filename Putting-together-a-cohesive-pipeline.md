@@ -9,6 +9,8 @@ This pipeline takes the scripts I got from Xuya and executes them in one command
 
 Proteomics analysis rely heavily on databases. The default database is the ensembl_human_37.70 database. 
 
+# TODO: I havent dynamically changed the home of the default fasta files 
+
 ### Augmenting the database
 
 If you would like to add to the database, you must add fasta files to the taxonomy.xml file. 
@@ -54,7 +56,6 @@ example of an augmented taxonomy.xml file. I had added some viral protein sequen
                 
         </taxon>
 </bioml>
-        
-
+       
 ```
 
