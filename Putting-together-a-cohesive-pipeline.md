@@ -9,11 +9,11 @@ This pipeline takes the scripts I got from Xuya and executes them in one command
 
 Proteomics analysis rely heavily on databases. The default database is the ensembl_human_37.70 database. 
 
-# TODO: I havent dynamically changed the path of the default fasta files 
+# TODO: I havent dynamically changed the path of the default fasta files or the taxon labels
 
 ### Augmenting the database
 
-If you would like to add to the database, you must add fasta files to the taxonomy.xml file. 
+If you would like to add to the database, you must add fasta files to the taxonomy.xml file. Remember the file paths to those fast files. You will add them to the parameters file in the next step. 
 
 
 The default taxonomy.xml file
@@ -58,4 +58,24 @@ example of an augmented taxonomy.xml file. I had added some viral protein sequen
 </bioml>
        
 ```
+## Step 1: The parameters file
+The parameters used in this pipeline are specified in parameters.txt. Do not change the names of the parameters and do not delete any parameters. The value of specific parameters may be blank. It is a tab separated file. Please keep it that way. 
+
+```
+taxon_label     ensembl_human_37_70_pipeline
+mz_error        20
+platform        iTRAQ4
+min_intensity   1000
+min_reporters   2
+path    /ifs/home/ay1392/prot_test
+pipeline_path   /ifs/home/ay1392/Proteomics_pipeline/new
+database_path1  /ifs/home/ay1392/ROT3/dasheen_mosaic.fasta
+database_path2  /ifs/home/ay1392/ROT3/murine_osteosarcoma_v.fasta
+database_path3  /ifs/home/ay1392/ROT3/fujinami_sarcoma.fasta
+database_path4  
+database_path5  
+database_path6  
+```
+
+
 
