@@ -9,7 +9,7 @@ This pipeline takes the scripts I got from Xuya and executes them in one command
 
 Proteomics analysis rely heavily on databases. The default database is the ensembl_human_37.70 database. 
 
-# TODO: I havent dynamically changed the home of the default fasta files 
+# TODO: I havent dynamically changed the path of the default fasta files 
 
 ### Augmenting the database
 
