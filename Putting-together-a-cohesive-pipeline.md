@@ -9,57 +9,12 @@ This pipeline takes the scripts I got from Xuya and executes them in one command
 
 Proteomics analysis rely heavily on databases. The default database is the ensembl_human_37.70 database. 
 
-# TODO: I havent dynamically changed the path of the default fasta files or the taxon labels
+# TODO: I havent learned how to write XML yet. I will re write the taxonomy.xml with the correct filepaths and incorporate new databases. At this step, also have the pipeline run setup.sh to concat and make one liner and pickle
 
-### Augmenting the database
-
-If you would like to add to the database, you must add fasta files to the taxonomy.xml file. Remember the file paths to those fast files. You will add them to the parameters file in the next step. 
-
-
-The default taxonomy.xml file
-```
-<?xml version="1.0"?>
-<bioml label="x! taxon-to-file matching list">
-        <taxon label="ensembl_human_37_70_orf0_orf1_orf2_pipeline">
-   
-                <file format="peptide" URL="/ifs/data/proteomics/tcga/databases/ensembl_human_37.70/proteome.fasta" />
-                <file format="mod" URL="/ifs/data/proteomics/tcga/databases/ensembl_human_37.70/mods.xml" />
-                <file format="saps" URL="/ifs/data/proteomics/tcga/databases/ensembl_human_37.70/saps.xml" />
-                
-                <file format="peptide" URL="/ifs/data/proteomics/tcga/databases/crap/proteome.fasta" />
-                <file format="mod" URL="/ifs/data/proteomics/tcga/databases/crap/crap_mod.xml" />
-                <file format="saps" URL="/ifs/data/proteomics/tcga/databases/crap/crap_saps.xml" />
-                
-        </taxon>
-</bioml>
-        
-```
-
-example of an augmented taxonomy.xml file. I had added some viral protein sequences to the database
-```
-<?xml version="1.0"?>
-<bioml label="x! taxon-to-file matching list">
-        <taxon label="ensembl_human_37_70_orf0_orf1_orf2_pipeline">
-        
-                <file format="peptide" URL="/ifs/home/ay1392/dasheen_mosaic.fasta" />
-                <file format="peptide" URL="/ifs/home/ay1392/fujinami_sarcoma.fasta" />
-                <file format="peptide" URL="/ifs/home/ay1392/murine_osteosarcoma_v.fasta" />
-                
-
-                <file format="peptide" URL="/ifs/data/proteomics/tcga/databases/ensembl_human_37.70/proteome.fasta" />
-                <file format="mod" URL="/ifs/data/proteomics/tcga/databases/ensembl_human_37.70/mods.xml" />
-                <file format="saps" URL="/ifs/data/proteomics/tcga/databases/ensembl_human_37.70/saps.xml" />
-                
-                <file format="peptide" URL="/ifs/data/proteomics/tcga/databases/crap/proteome.fasta" />
-                <file format="mod" URL="/ifs/data/proteomics/tcga/databases/crap/crap_mod.xml" />
-                <file format="saps" URL="/ifs/data/proteomics/tcga/databases/crap/crap_saps.xml" />
-                
-        </taxon>
-</bioml>
-       
-```
-## Step 1: The parameters file
+## Step 2: The parameters file
 The parameters used in this pipeline are specified in parameters.txt. Do not change the names of the parameters and do not delete any parameters. The value of specific parameters may be blank. It is a tab separated file. Please keep it that way. 
+
+# TODO: Add parameters for the first Xtandem run: The modifications 
 
 ```
 taxon_label     ensembl_human_37_70_pipeline
@@ -76,6 +31,23 @@ database_path4
 database_path5  
 database_path6  
 ```
+## Step 3: The steps file 
 
+The steps file dictates the steps the parameters will run. For steps that depend on previous steps the pipeline 
+holds the job until the previous step is finished, and checks to make sure that the error files for the previous step are empty before deploying the next step. 
 
+Here, the whole pipeline will be run
+```
+run_XTandem.sh
+run_parse_XTandem.sh
+run_mgf_selector.sh
+run_combine_ident.quant.sh
+combine_fractions.sh
+run_pgxPassign_protein.sh
+```
+
+Here, only the last step will be run if the combinefractions error file is empty. 
+```
+run_pgxPassign_protein.sh
+```
 
