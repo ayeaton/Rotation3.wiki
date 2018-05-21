@@ -1,13 +1,14 @@
 # Description of the pipeline
 
-This pipeline takes the scripts I got from Xuya and executes them in one command. However, there are a few things that must be done before we get there. First, an explanation of the structure of the pipeline. 
+This pipeline takes the scripts I got from Xuya and executes them in a few simple commands. 
 
-  
-# Tutorial
+# Walk through pipeline
 
 ## Step 1: The database
 
-Proteomics analysis rely heavily on databases. The default database is the ensembl_human_37.70 database. 
+Proteomics analyses rely heavily on databases. The default database in this pipeline is the ensembl_human_37.70 database. 
+
+**run write_taxonomy.sh script**
 
 # TODO: incorporate write_taxonomy.sh 
 
