@@ -4,6 +4,9 @@ This pipeline takes the scripts I got from Xuya and executes them in a few simpl
 
 # Walk through pipeline
 
+# WHY DOES IT NOT WAIT FOR ALL mgf* ONLY WAITS FOR THE FIRST ONE
+
+
 ## Step 1: The database
 
 Proteomics analyses rely heavily on databases. The default database in this pipeline is the ensembl_human_37.70 database. The first step is to create the taxonomy.xml file which will be used by X!Tandem to identify proteins. Additional databases may be added by providing their paths to the write_taxonomy.sh script. 
