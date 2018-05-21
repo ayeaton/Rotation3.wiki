@@ -6,31 +6,28 @@ This pipeline takes the scripts I got from Xuya and executes them in a few simpl
 
 ## Step 1: The database
 
-Proteomics analyses rely heavily on databases. The default database in this pipeline is the ensembl_human_37.70 database. 
+Proteomics analyses rely heavily on databases. The default database in this pipeline is the ensembl_human_37.70 database. The first step is to create the taxonomy.xml file which will be used by X!Tandem to identify proteins. Additional databases may be added by providing their paths to the write_taxonomy.sh script. 
+
+# maybe have the parameters run from the parameters.txrt. but I havent figured out how to pass the database paths correctly yet 
 
 **run write_taxonomy.sh script**
-
-# TODO: incorporate write_taxonomy.sh 
+```
+qsub write_taxonomy.sh $taxon_label $path_to_pipeline $path_to_additional_database1 $path_to_additional_database2 $path_to_additional_database4 etc
+```
 
 ## Step 2: The parameters file
-The parameters used in this pipeline are specified in parameters.txt. Do not change the names of the parameters and do not delete any parameters. The value of specific parameters may be blank. It is a tab separated file. Please keep it that way. 
+The parameters used in this pipeline are specified in parameters.txt. Do not change the names of the parameters and do not delete any parameters. The value of specific parameters may be blank. It is a tab separated file. 
 
 # TODO: Add parameters for the first Xtandem run: The modifications 
 
 ```
-taxon_label     ensembl_human_37_70_pipeline
+taxon_label     ensembl_human_37_70
 mz_error        20
 platform        iTRAQ4
 min_intensity   1000
 min_reporters   2
 path    /ifs/home/ay1392/prot_test
 pipeline_path   /ifs/home/ay1392/Proteomics_pipeline/new
-database_path1  /ifs/home/ay1392/ROT3/dasheen_mosaic.fasta
-database_path2  /ifs/home/ay1392/ROT3/murine_osteosarcoma_v.fasta
-database_path3  /ifs/home/ay1392/ROT3/fujinami_sarcoma.fasta
-database_path4  
-database_path5  
-database_path6  
 ```
 ## Step 3: The steps file 
 
