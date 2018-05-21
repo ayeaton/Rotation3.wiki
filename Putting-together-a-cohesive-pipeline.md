@@ -9,7 +9,7 @@ This pipeline takes the scripts I got from Xuya and executes them in one command
 
 Proteomics analysis rely heavily on databases. The default database is the ensembl_human_37.70 database. 
 
-# TODO: I havent learned how to write XML yet. I will re write the taxonomy.xml with the correct filepaths and incorporate new databases. At this step, also have the pipeline run setup.sh to concat and make one liner and pickle
+# TODO: incorporate write_taxonomy.sh 
 
 ## Step 2: The parameters file
 The parameters used in this pipeline are specified in parameters.txt. Do not change the names of the parameters and do not delete any parameters. The value of specific parameters may be blank. It is a tab separated file. Please keep it that way. 
