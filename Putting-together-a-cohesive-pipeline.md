@@ -25,6 +25,13 @@ database_path4
 database_path5
 database_path6
 ```
+
+* taxon_label *
+* 
+
+
+
+
 ## Step 2: The **steps.txt** file 
 
 The steps file dictates the steps the parameters will run. For steps that depend on previous steps, the pipeline 
