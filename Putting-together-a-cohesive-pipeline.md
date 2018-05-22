@@ -69,4 +69,5 @@ run_pgxPassign_protein.sh
 
 ## Warnings
 
-**## It **
+### It is important that the taxonomy.xml file and the and the Xtandem script have the same taxon_label. 
+If there are funky errors or the t.xml files aren't being created at the Xtandem/ parseXtandem steps, check the output files within each taxon_label* directory. 
