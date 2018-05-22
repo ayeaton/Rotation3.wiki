@@ -30,7 +30,7 @@ database_path6
 * mz_error is used by mgf_selector
 * precursor_mass_error_ppm  is used by Xtandem
 * fragment_mass_error_ppm is used by Xtandem
-* platform specifies what platform, options are iTRAQ4 or iTRAQ8 I believe ****check****
+* platform specifies the platform. The options are iTRAQ4 and iTRAQ8
 * min_intensity is used by mgf_selector
 * min_reporters is used by mgf_selector
 * fixed_mods is used by Xtandem
