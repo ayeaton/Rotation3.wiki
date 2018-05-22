@@ -26,11 +26,19 @@ database_path5
 database_path6
 ```
 
-* taxon_label *
-* 
-
-
-
+* taxon_label is used as an identifier by tandem to identify the taxonomy.xml file
+* mz_error is used by mgf_selector
+* precursor_mass_error_ppm  is used by Xtandem
+* fragment_mass_error_ppm is used by Xtandem
+* platform specifies what platform, options are iTRAQ4 or iTRAQ8 I believe ****check****
+* min_intensity is used by mgf_selector
+* min_reporters is used by mgf_selector
+* fixed_mods is used by Xtandem
+* potential_mods is used by Xtandem
+* path specifies path to data. Within this directory there should be multiple directories containing mgf files
+* pipeline_path specifies path to the pipeline
+* database_path1-6 specifies path to any additional databases. I only went to six but adding more is fairly easy. 
+The databases need to be added to the taxonomy.xml, and to the set_up.sh script and the pgx_ind.sh script. 
 
 ## Step 2: The **steps.txt** file 
 
@@ -38,8 +46,6 @@ The steps file dictates the steps the parameters will run. For steps that depend
 holds the job until the previous step is finished, and checks to make sure that the error files for the previous step are empty before deploying the next step. 
 
 Here, the whole pipeline will be run
-
-# change names of the steps?
 
 ```
 write_taxonomy.sh
