@@ -37,8 +37,8 @@ database_path6
 * potential_mods is used by Xtandem
 * path specifies path to data. Within this directory there should be multiple directories containing mgf files
 * pipeline_path specifies path to the pipeline
-* database_path1-6 specifies path to any additional databases. I only went to six but adding more is fairly easy. 
-The databases need to be added to the taxonomy.xml, and to the set_up.sh script and the pgx_ind.sh script. 
+* database_path1-6 specifies path to any additional databases 
+ 
 
 ## Step 2: The **steps.txt** file 
 
