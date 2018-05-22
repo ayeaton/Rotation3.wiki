@@ -45,6 +45,8 @@ database_path6
 The steps file dictates the steps the parameters will run. For steps that depend on previous steps, the pipeline 
 holds the job until the previous step is finished, and checks to make sure that the error files for the previous step are empty before deploying the next step. 
 
+I made the pipeline pause in between some steps. Due to a lag in submitting jobs on the cluster, sometimes the jobs wouldn't submit in the correct order. 
+
 Here, the whole pipeline will be run
 
 ```
