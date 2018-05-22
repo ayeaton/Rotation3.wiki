@@ -2,7 +2,7 @@
 
 This pipeline takes the scripts I got from Xuya and executes them in a few simple commands. 
 
-## Step 1: The parameters file
+## Step 1: The **parameters.txt** file
 The parameters used in this pipeline are specified in parameters.txt. Do not change the names of the parameters and do not delete any parameters. The value of specific parameters may be blank. It is a tab separated file. 
 
 ```
@@ -25,7 +25,7 @@ database_path4
 database_path5
 database_path6
 ```
-## Step 2: The steps file 
+## Step 2: The **steps.txt** file 
 
 The steps file dictates the steps the parameters will run. For steps that depend on previous steps, the pipeline 
 holds the job until the previous step is finished, and checks to make sure that the error files for the previous step are empty before deploying the next step. 
