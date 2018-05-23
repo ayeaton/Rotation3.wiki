@@ -2,7 +2,7 @@
 
 I decided to look at the microbiome of Ovarian, Breast, and Colon cancer for one of my rotation projects. I wanted to be exposed to some proteogenomic analysis and this is what I came up with. 
 
-Briefly, I (or Cooper) take the fastq files of raw sequencing reads (these samples are from the TCGA and I believe are matched to CPTAC samples) and use the biobakery pipeline. The biobakery pipeline aligns the reads to the human genome, and throws those reads out. Then the pipeline attempts to identify Taxa (Bacterial or Viral) from the reads that are left. 
+Briefly, I (or Cooper) take the fastq files of raw sequencing reads and use the biobakery pipeline. The biobakery pipeline aligns the reads to the human genome, and throws those reads out. Then the pipeline attempts to identify Taxa (Bacterial or Viral) from the reads that are left. 
 
 The output from biobakery is a list of proteins that did not map to Human. These proteins are annotated with the taxa that they probably come from. In the first run, There were only 3 proteins that mapped to a taxa. Each protein mapped to a different taxa, and the taxa were all viral. The rest of the output was proteins with unidentified classification. When we looked these proteins up, they aren't specifically bacterial or viral, they are found in many other organisms. When we search these proteins, the experiments that resulted in their identification is often mammalian. 
 
@@ -197,7 +197,7 @@ TCGA_114C_25-1313-01A-01_29-1766-01A-01_24-2261-01A-01_W_JHUZ_20130625_F19.mgf  
 
 **I combine the identities of the peptides from Xtandem to the quantities of the peptides from mgf_select_reporter.pl**
 
-Using Xuya's combine.ident.quant.R, the two files are merged on filename and scan. Then each iTrack track is multiplied by the iTrack.sum, to produce a final output. 
+Using Xuya's combine.ident.quant.R, the two files are merged on filename and scan. Then each iTRAQ track is multiplied by the iTRAQ.sum, to produce a final output. 
 For each fractionation, there is an output file that looks like this:
 
 ```
