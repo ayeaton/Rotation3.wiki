@@ -71,3 +71,5 @@ run_pgxPassign_protein.sh
 
 ### It is important that the taxonomy.xml file and the and the Xtandem script have the same taxon_label. 
 If there are funky errors or the t.xml files aren't being created at the Xtandem/ parseXtandem steps, check the output files within each taxon_label* directory. 
+
+### If there are funky errors like module file for 'local' not found, the script might be running on GPU. Try running it again ( I will look further into pushing to cpu all the time)
