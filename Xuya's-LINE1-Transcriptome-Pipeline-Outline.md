@@ -2,6 +2,7 @@
 
 I will not be using this pipeline in the end, because of complications with Alu transcription. Active Alu elements are transcribed by RNA pol III. Alu can be found in gene regions and be transcribed by RNA Pol II as part of a longer mRNA and not be retro-transcriptionally active. This pipeline measures all Alu elements at the mRNA level. That would be troublesome, because not all of what I measure is truly retro-transpositionally active. I will use a method published by Giorgio Dieci instead. 
 
+
 Giorgio Dieci has actually created a pipeline to deal with this issue for Alu elements. He has written several papers on it, [here](http://www.mdpi.com/2311-553X/3/1/15), and [here](https://www.ncbi.nlm.nih.gov/pubmed/25550429). I have looked for code relating to his newest method (2017), but I can't find it. I found that he, his collaborator on the 2014 paper, and others, are actively working on a project to study [pan-cancer alu expression](https://www.researchgate.net/project/Pan-Cancer-analysis-of-Alu-retrotransposon-expression). 
 
 I decided to drop the idea of studying Alu as the main focus for my rotation because there is a whole group working on it, and they have a more advanced method now, and the proteomics wouldn't really confer any advantage to a study that I did. 
