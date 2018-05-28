@@ -5,7 +5,7 @@ repeats2.gtf was a gtf from repeat masker. hg37_genes_ref2.gtf is the hg37 gtf
 ```
 #!/bin/bash
 #$ -S /bin/bash
-```
+
 grep "AluY" repeats2.gtf > aluY.gtf
 grep "AluYa5" repeats2.gtf > aluYa5.gtf
 grep "AluYa8" repeats2.gtf > aluYa8.gtf
