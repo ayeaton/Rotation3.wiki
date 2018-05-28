@@ -1,4 +1,22 @@
-## 1. sort bam files like in Xuya's pipeline
+## 1. I created a gtf file containing both ALU and genes from hg37
+
+repeats2.gtf was a gtf from repeat masker. hg37_genes_ref2.gtf is the hg37 gtf
+
+```
+#!/bin/bash
+#$ -S /bin/bash
+```
+grep "AluY" repeats2.gtf > aluY.gtf
+grep "AluYa5" repeats2.gtf > aluYa5.gtf
+grep "AluYa8" repeats2.gtf > aluYa8.gtf
+grep "AluYb8a" repeats2.gtf > aluYb8a.gtf
+grep "AluSx" repeats2.gtf > aluSx.gtf
+grep "AluSg" repeats2.gtf >aluSg.gtf
+
+cat hg37_genes_ref2.gtf aluY.gtf aluYa5.gtf aluYa8.gtf aluYb8a.gtf aluSx.gtf aluSg.gtf > hg37_genes_Alu.gtf```
+```
+
+## sort bam files like in Xuya's pipeline
 
 ## 2. convert sorted bams to fastq
 
