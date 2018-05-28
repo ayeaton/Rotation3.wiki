@@ -13,7 +13,18 @@ grep "AluYb8a" repeats2.gtf > aluYb8a.gtf
 grep "AluSx" repeats2.gtf > aluSx.gtf
 grep "AluSg" repeats2.gtf >aluSg.gtf
 
-cat hg37_genes_ref2.gtf aluY.gtf aluYa5.gtf aluYa8.gtf aluYb8a.gtf aluSx.gtf aluSg.gtf > hg37_genes_Alu.gtf```
+cat hg37_genes_ref2.gtf aluY.gtf aluYa5.gtf aluYa8.gtf aluYb8a.gtf aluSx.gtf aluSg.gtf > hg37_genes_Alu.gtf
+```
+
+## 2. I got the necessary fasta files
+
+
+
+
+## 2. Generate genome/index file in STAR
+
+```
+
 ```
 
 ## sort bam files like in Xuya's pipeline
