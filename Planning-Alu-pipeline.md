@@ -1,6 +1,4 @@
-## 1. I created a gtf file containing both ALU and genes from hg37
-
-repeats2.gtf was a gtf from repeat masker. hg37_genes_ref2.gtf is the hg37 gtf
+## 1. I created a gtf file containing both ALU and genes from hg38
 
 ```
 #!/bin/bash
@@ -13,7 +11,7 @@ grep "AluYb8a" repeats2.gtf > aluYb8a.gtf
 grep "AluSx" repeats2.gtf > aluSx.gtf
 grep "AluSg" repeats2.gtf >aluSg.gtf
 
-cat hg37_genes_ref2.gtf aluY.gtf aluYa5.gtf aluYa8.gtf aluYb8a.gtf aluSx.gtf aluSg.gtf > hg37_genes_Alu.gtf
+cat hg378_genes_ref2.gtf aluY.gtf aluYa5.gtf aluYa8.gtf aluYb8a.gtf aluSx.gtf aluSg.gtf > hg37_genes_Alu.gtf
 ```
 
 ## 2. I got the necessary fasta files
