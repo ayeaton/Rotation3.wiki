@@ -23,6 +23,21 @@ found in matched normals but not in non matched controls Acanthamoeba, Naegleria
 
 ****Aadra P. Bhatt PhD  Matthew R. Redinbo PhD  Scott J. Bultman PhD The role of the microbiome in cancer development and therapy****
 
+**Breast** Urbaniak C, Gloor GB, Brackstone M, Scott L, Tangney M, Reid G. The microbiota of breast tissue and its association with breast cancer. Appl Environ Microbiol. 2016;82:5039‐5048.
+Bacillus
+Enterobacteriaceae
+Staphylococcus
+Comamonadaceae
+
+reduced in breast cancer
+Prevotella
+Lactococcus
+Corynebacterium
+Streptococcus
+Micrococcus
+
+
+
 
 ## Colon
 
