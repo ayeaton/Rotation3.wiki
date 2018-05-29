@@ -31,7 +31,23 @@ aluSx
 ## 2. Generate genome/index file in STAR
 
 ```
+#!/bin/bash
+#$ -S /bin/bash
 
+module load star/2.4.5a
+toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
+star_index_path=/ifs/home/ay1392/ROT3/star
+
+aluY_fasta=/ifs/home/ay1392/ROT3/aluY.fa
+aluYa5_fasta=/ifs/home/ay1392/ROT3/aluYa5.fa
+aluYa8_fasta=/ifs/home/ay1392/ROT3/aluYa8.fa
+aluSg_fasta=/ifs/home/ay1392/ROT3/aluSg.fa
+aluSx_fasta=/ifs/home/ay1392/ROT3/aluSx.fa
+hg37_genome=/ifs/home/ay1392/ROT3/hg37_genome.fa
+
+genes_alu_gtf=/ifs/home/ay1392/hg37_genes_Alu.gtf
+
+$toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFastaFiles "$hg37_genome" "$aluY_fasta" "$aluYa5_fasta" "$aluYa8_fasta" "$aluSg_fasta" "$aluSx_fasta"  --sjdbOverhang 100 --sjdbGTFfile "$genes_alu_gtf" --runThreadN 8
 ```
 
 ## sort bam files like in Xuya's pipeline
