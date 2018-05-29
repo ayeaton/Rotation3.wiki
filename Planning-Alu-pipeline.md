@@ -71,6 +71,16 @@ samtools sort $pathbam/$bamf $pathout/$sortbampre
 
 ## 2. convert sorted bams to fastq
 
+```
+#!/bin/bash
+#$ -S /bin/bash
+
+module load samtools
+
+sampleprefix=$(echo $bamfile | rev | cut -d'/' -f1 | rev)
+samtools fastq $bamfile > $outputfolder/$sampleprefix.fastq
+```
+
 ## some other star things
 
 ## 5. use HTSeq to quantify
