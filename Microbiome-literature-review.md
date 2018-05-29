@@ -6,9 +6,11 @@ This group found microbiome in triple negative breast cancer and head and neck c
 
 The study used a pan pathogen array called 'PathoChip' to detect viruses, bacteria, fungal, and parasitic features. Has 60,000 probes. 
 
-Many studies have identified Human Papillomavirus (HPV). Specifically HPV-16 and HPV-18.  
+Many studies have identified Human Papillomavirus (HPV). Specifically HPV-16 and HPV-18. This study identified more HPVs such as HPV-2, 4, 5, 6b, 7, 10, 32, 48, 49, 50, 60, 54, 92, 96, 101, 128, 129, 131, 132. These HPVs were higher in controls vs tumor HPV 41, 88, 53 and 103. They also found Herpesviridae  HHV4, HHV8, HHV5, HHV6a, HHV 6b
+and Poxviridae (both pox and parapoxvirus), Polyomaviridae (Merkel cell polyomavirus, JC polyomavirus, Simian virus 40), Retroviridae (Simian foamy virus, Mouse mammary tumor virus). These were found in ovarian Monkeypox virus, Myxoma virus, Yaba monkey tumor virus (YMTV), Yaba-like disease virus (YLDV)] and parapoxviruses [(Pseudocowpox virus (PCP), Orf virus (Orf), Bovine papular stomatitis virus (BPSV). 
 
-This study found many viruses in the ovarian transcriptome
+
+****Aadra P. Bhatt PhD  Matthew R. Redinbo PhD  Scott J. Bultman PhD The role of the microbiome in cancer development and therapy****
 
 
 ## Colon
