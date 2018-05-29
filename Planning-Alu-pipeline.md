@@ -11,7 +11,7 @@ grep "AluYb8a" repeats2.gtf > aluYb8a.gtf
 grep "AluSx" repeats2.gtf > aluSx.gtf
 grep "AluSg" repeats2.gtf >aluSg.gtf
 
-cat hg378_genes_ref2.gtf aluY.gtf aluYa5.gtf aluYa8.gtf aluYb8a.gtf aluSx.gtf aluSg.gtf > hg37_genes_Alu.gtf
+cat hg38_genes_ref2.gtf aluY.gtf aluYa5.gtf aluYa8.gtf aluYb8a.gtf aluSx.gtf aluSg.gtf > hg38_genes_Alu.gtf
 ```
 
 ## 2. I got the necessary fasta files
@@ -41,11 +41,11 @@ aluYa5_fasta=/ifs/home/ay1392/ROT3/aluYa5.fa
 aluYa8_fasta=/ifs/home/ay1392/ROT3/aluYa8.fa
 aluSg_fasta=/ifs/home/ay1392/ROT3/aluSg.fa
 aluSx_fasta=/ifs/home/ay1392/ROT3/aluSx.fa
-hg37_genome=/ifs/home/ay1392/ROT3/hg37_genome.fa
+hg38_genome=/ifs/home/ay1392/ROT3/hg38_genome.fa
 
 genes_alu_gtf=/ifs/home/ay1392/hg37_genes_Alu.gtf
 
-$toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFastaFiles "$hg37_genome" "$aluY_fasta" "$aluYa5_fasta" "$aluYa8_fasta" "$aluSg_fasta" "$aluSx_fasta"  --sjdbOverhang 100 --sjdbGTFfile "$genes_alu_gtf" --runThreadN 8
+$toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFastaFiles "$hg38_genome" "$aluY_fasta" "$aluYa5_fasta" "$aluYa8_fasta" "$aluSg_fasta" "$aluSx_fasta"  --sjdbOverhang 100 --sjdbGTFfile "$genes_alu_gtf" --runThreadN 8
 ```
 
 ## 3.  sort bam files 
