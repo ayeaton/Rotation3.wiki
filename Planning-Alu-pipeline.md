@@ -71,9 +71,7 @@ samtools sort $pathbam/$bamf $pathout/$sortbampre
 
 ## 2. convert sorted bams to fastq
 
-## 3. create index with all the Alus and the human genome
-
-## 4. run the steps Xuya did but I dont quite understand
+## some other star things
 
 ## 5. use HTSeq to quantify
 
