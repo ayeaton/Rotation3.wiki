@@ -50,7 +50,7 @@ genes_alu_gtf=/ifs/home/ay1392/hg37_genes_Alu.gtf
 $toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFastaFiles "$hg37_genome" "$aluY_fasta" "$aluYa5_fasta" "$aluYa8_fasta" "$aluSg_fasta" "$aluSx_fasta"  --sjdbOverhang 100 --sjdbGTFfile "$genes_alu_gtf" --runThreadN 8
 ```
 
-## sort bam files like in Xuya's pipeline
+## 3.  sort bam files like in Xuya's pipeline
 
 ## 2. convert sorted bams to fastq
 
