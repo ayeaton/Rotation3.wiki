@@ -50,7 +50,24 @@ genes_alu_gtf=/ifs/home/ay1392/hg37_genes_Alu.gtf
 $toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFastaFiles "$hg37_genome" "$aluY_fasta" "$aluYa5_fasta" "$aluYa8_fasta" "$aluSg_fasta" "$aluSx_fasta"  --sjdbOverhang 100 --sjdbGTFfile "$genes_alu_gtf" --runThreadN 8
 ```
 
-## 3.  sort bam files like in Xuya's pipeline
+## 3.  sort bam files 
+
+```
+#!/bin/bash
+#$ -S /bin/bash
+
+module load samtools
+module load java/1.8
+module load jre/1.8
+
+bamf=TCGA-13-1482-01A-01R-1565-13_rnaseq.bam
+pathbam=/ifs/data/proteomics/projects/Anna/Retrotransp-transcription/Ovarian/aluY/BAM 
+pathout=/ifs/home/ay1392/ROT3/sortedBAM
+
+sortbampre=${bamf/%.bam/.sort}
+samtools sort $pathbam/$bamf $pathout/$sortbampre
+```
+
 
 ## 2. convert sorted bams to fastq
 
