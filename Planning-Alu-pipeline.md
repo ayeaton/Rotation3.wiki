@@ -69,7 +69,7 @@ samtools sort $pathbam/$bamf $pathout/$sortbampre
 ```
 
 
-## 2. convert sorted bams to fastq
+## 4. convert sorted bams to fastq
 
 ```
 #!/bin/bash
