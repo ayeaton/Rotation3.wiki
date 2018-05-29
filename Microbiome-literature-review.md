@@ -42,4 +42,25 @@ Micrococcus
 ## Colon
 
 
+****Aadra P. Bhatt PhD  Matthew R. Redinbo PhD  Scott J. Bultman PhD The role of the microbiome in cancer development and therapy****
+
+Increased in colon:
+Fusobacterium
+Proteobacteria, Dorea spp., Faecalibacterium spp.
+30 Genera, including: Acidovorax, Aquabacterium, Cloacibacterium, Helicobacter, Lactococcus, Lactobacillus, Pseudomonas
+Bifidobacterium sp, Eubacteria
+Fusobacterium nucleatum, Enterobacteriaceae, Methanobrevibacter (Archaea, Methanobacteriales)
+ADENOMA: Blautia, Ruminococcus, Clostridium, Lachnospiraceae; CARCINOMA: Fusobacterium, Bacteroides, Phascolarctobacterium, Porphyromonas
+
+Fusobacterium and Providencia, Streptococcus bovis ****M Champer  AM Wong  J Champer  IL Brito  PW Messer  JY Hou  JD Wright The role of the vaginal microbiome in gynaecological cancer
+ ****
+
+ETC -- its a review
+
+
 ## Gastric
+
+****M Champer  AM Wong  J Champer  IL Brito  PW Messer  JY Hou  JD Wright The role of the vaginal microbiome in gynaecological cancer
+ ****
+
+h pylori
