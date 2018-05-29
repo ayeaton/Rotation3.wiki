@@ -18,6 +18,10 @@ cat hg37_genes_ref2.gtf aluY.gtf aluYa5.gtf aluYa8.gtf aluYb8a.gtf aluSx.gtf alu
 
 ## 2. I got the necessary fasta files
 
+The fasta files for each alu element was compiled from the consensus sequence from that paper I had open yesterday but cant find right at this moment. I named the alu elements to match the GTF file names. 
+
+I only used elements where I had both .fa and .gtf. 
+
 
 
 
