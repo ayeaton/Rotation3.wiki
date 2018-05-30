@@ -26,28 +26,6 @@ aluYa8
 aluSg
 aluSx
 
-## 2. Generate genome/index file in STAR
-
-```
-#!/bin/bash
-#$ -S /bin/bash
-
-module load star/2.4.5a
-toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
-star_index_path=/ifs/home/ay1392/ROT3/star
-
-aluY_fasta=/ifs/home/ay1392/ROT3/aluY.fa
-aluYa5_fasta=/ifs/home/ay1392/ROT3/aluYa5.fa
-aluYa8_fasta=/ifs/home/ay1392/ROT3/aluYa8.fa
-aluSg_fasta=/ifs/home/ay1392/ROT3/aluSg.fa
-aluSx_fasta=/ifs/home/ay1392/ROT3/aluSx.fa
-hg38_genome=/ifs/home/ay1392/ROT3/hg38_genome.fa
-
-genes_alu_gtf=/ifs/home/ay1392/hg37_genes_Alu.gtf
-
-$toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFastaFiles "$hg38_genome" "$aluY_fasta" "$aluYa5_fasta" "$aluYa8_fasta" "$aluSg_fasta" "$aluSx_fasta"  --sjdbOverhang 100 --sjdbGTFfile "$genes_alu_gtf" --runThreadN 8
-```
-
 ## 3.  sort bam files 
 
 ```
@@ -79,10 +57,37 @@ sampleprefix=$(echo $bamfile | rev | cut -d'/' -f1 | rev)
 samtools fastq $bamfile > $outputfolder/$sampleprefix.fastq
 ```
 
-## some other star things
+## 5. Generate genome/index file in STAR
 
-## 5. use HTSeq to quantify
+```
+#!/bin/bash
+#$ -S /bin/bash
 
-## 6. for Alus that have more than some cutoff aligned, go to sitepro step in the cistrome pipeline on galaxy and determine if it should be kept or not. 
+module load star/2.4.5a
+toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
+star_index_path=/ifs/home/ay1392/ROT3/star
 
-## 7. The output is the quantification of all annotated genes, and Alu that pass both thresholds
+aluY_fasta=/ifs/home/ay1392/ROT3/aluY.fa
+aluYa5_fasta=/ifs/home/ay1392/ROT3/aluYa5.fa
+aluYa8_fasta=/ifs/home/ay1392/ROT3/aluYa8.fa
+aluSg_fasta=/ifs/home/ay1392/ROT3/aluSg.fa
+aluSx_fasta=/ifs/home/ay1392/ROT3/aluSx.fa
+hg38_genome=/ifs/home/ay1392/ROT3/hg38_genome.fa
+
+genes_alu_gtf=/ifs/home/ay1392/hg37_genes_Alu.gtf
+
+$toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFastaFiles "$hg38_genome" "$aluY_fasta" "$aluYa5_fasta" "$aluYa8_fasta" "$aluSg_fasta" "$aluSx_fasta"  --sjdbOverhang 100 --sjdbGTFfile "$genes_alu_gtf" --runThreadN 8
+```
+
+
+## 6. Align reads to this index
+
+## 7. Using splice junction information from step 6, recreate an index 
+
+## 8. Align read using this new index 
+
+## 9. use HTSeq to quantify
+
+## 10. for Alus that have more than some cutoff aligned, go to sitepro step in the cistrome pipeline on galaxy and determine if it should be kept or not. 
+
+## 11. The output is the quantification of all annotated genes, and Alu that pass both thresholds
