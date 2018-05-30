@@ -82,7 +82,7 @@ $toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFas
 
 ## 6. Align reads to this index
 
-## 7. Using splice junction information from step 6, recreate an index 
+## 7. Using splice junction information from step 6, concat and recreate an index 
 
 ## 8. Align read using this new index 
 
