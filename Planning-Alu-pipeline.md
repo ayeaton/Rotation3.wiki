@@ -109,6 +109,32 @@ cat *SJ.out.tab > align_1_all_SJ.out.tab
 
 ## 7. Using splice junction information from step 6, concat and recreate an index 
 
+
+```
+#!/bin/bash
+#$ -S /bin/bash
+
+module load star/2.4.5a
+toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
+star_index_path=/ifs/home/ay1392/ROT3/star
+path=/ifs/home/ay1392/ROT3/align_1_all_SJ.out.tab
+outputpath=/ifs/home/ay1392/ROT3/star_2
+
+aluY_fasta=/ifs/home/ay1392/ROT3/files_in_use/aluY.fa
+aluYa5_fasta=/ifs/home/ay1392/ROT3/files_in_use/aluYa5.fa
+aluYa8_fasta=/ifs/home/ay1392/ROT3/files_in_use/aluYa8.fa
+aluSg_fasta=/ifs/home/ay1392/ROT3/files_in_use/aluSg.fa
+aluSx_fasta=/ifs/home/ay1392/ROT3/files_in_use/aluSx.fa
+hg38_genome=/ifs/home/ay1392/ROT3/files_in_use/hg38.fa
+
+genes_alu_gtf=/ifs/home/ay1392/ROT3/files_in_use/hg38_genes_Alu.gtf
+
+$toolpath/STAR --runMode genomeGenerate --genomeDir $outputpath --genomeFastaFiles "$hg38_genome" "$aluY_fasta" "$aluYa5_fasta" "$aluYa8_fasta" "$aluSg_fasta" "$aluSx_fasta"  --sjdbOverhang 100 \
+        --runThreadN 2 --sjdbFileChrStartEnd $path
+recreate_index.sh (END) 
+
+```
+
 ## 8. Align read using this new index 
 
 ## 9. use HTSeq to quantify
