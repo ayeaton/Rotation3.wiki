@@ -21,6 +21,11 @@ Trichomonas
 
 found in matched normals but not in non matched controls Acanthamoeba, Naegleria, Taenia and Trichinella.
 
+
+**Shigella** https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3040089/
+
+
+
 ****Aadra P. Bhatt PhD  Matthew R. Redinbo PhD  Scott J. Bultman PhD The role of the microbiome in cancer development and therapy****
 
 **Breast** Urbaniak C, Gloor GB, Brackstone M, Scott L, Tangney M, Reid G. The microbiota of breast tissue and its association with breast cancer. Appl Environ Microbiol. 2016;82:5039‐5048.
