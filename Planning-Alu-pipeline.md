@@ -79,8 +79,33 @@ genes_alu_gtf=/ifs/home/ay1392/hg37_genes_Alu.gtf
 $toolpath/STAR --runMode genomeGenerate --genomeDir $star_index_path --genomeFastaFiles "$hg38_genome" "$aluY_fasta" "$aluYa5_fasta" "$aluYa8_fasta" "$aluSg_fasta" "$aluSx_fasta"  --sjdbOverhang 100 --sjdbGTFfile "$genes_alu_gtf" --runThreadN 8
 ```
 
-
 ## 6. Align reads to this index
+
+```
+#!/bin/bash
+#$ -S /bin/bash
+
+
+module load star/2.4.5a
+toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
+star_index_path=/ifs/home/ay1392/ROT3/star
+#sample=$1
+path=/ifs/home/ay1392/ROT3/
+fastq=$1
+outputpath=/ifs/home/ay1392/ROT3/align_1.$fastq
+
+$toolpath/STAR --genomeDir $star_index_path --readFilesIn /ifs/home/ay1392/ROT3/fastq/$fastq --runThreadN 4 --outFilterMultimapScoreRange 1 --outFilterMultimapNmax 20 \
+        --outFilterMismatchNmax 10 --alignIntronMax 500000 --alignMatesGapMax 1000000 --sjdbScore 2 --alignSJDBoverhangMin 1 \
+        --genomeLoad NoSharedMemory --readFilesCommand cat --outFilterMatchNminOverLread 0.33 --outFilterScoreMinOverLread 0.33 \
+        --sjdbOverhang 100 --outSAMstrandField intronMotif --outSAMtype None --outSAMmode None  --outFileNamePrefix $outputpath
+```
+
+### Then concatenate the splice out puts
+
+```
+cat *SJ.out.tab > align_1_all_SJ.out.tab
+
+```
 
 ## 7. Using splice junction information from step 6, concat and recreate an index 
 
