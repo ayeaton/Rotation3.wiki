@@ -16,7 +16,7 @@ In each file, there are 4 samples because the Mass spec was done with iTRAQ4. Ea
 **Creating the database**
 
 I used uniprot and NCBI to get fasta files for each bacteria, virus or fungus. I used NCBI for the different HPVs because NCBI had more of them. 
-I clean the fasta files in R. 
+I clean the fasta files in R. I make sure the proteins are for the same organism and same strain, I remove dupelicate genes, and convert NCBI to uniprot or vice versa. 
 
 
 **I start with mgf files**
