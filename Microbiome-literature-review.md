@@ -27,7 +27,7 @@ Pneumocystis
 Acremonium
 Cladophialophora
 Malassezia
-Pleistophora
+Pleistophora - didnt get this one
 
 found in matched normals but not in non matched controls Acanthamoeba, Naegleria, Taenia and Trichinella.
 
