@@ -13,6 +13,11 @@ I am using Proteomics data from Ovarian cancer. The data was made available by t
 
 In each file, there are 4 samples because the Mass spec was done with iTRAQ4. Each sample was labelled with a unique identifier and run through the mass spec. 
 
+**Creating the database**
+
+I used uniprot and NCBI to get fasta files for each bacteria, virus or fungus. I used NCBI for the different HPVs because NCBI had more of them. 
+I clean the fasta files in R. 
+
 
 **I start with mgf files**
 
