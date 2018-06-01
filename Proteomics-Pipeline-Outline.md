@@ -8,15 +8,23 @@ The output from biobakery is a list of proteins that did not map to Human. These
 
 I query the proteomic dataset using the taxa and proteins from the biobakery pipeline, as well as taxa shown to be relevant to ovarian (or breast of colon) in the literature. 
 
+
+### Database clean up
+
+I used uniprot and NCBI to get fasta files for each bacteria, virus or fungus. I used NCBI for the different HPVs because NCBI had more of them. 
+I clean the fasta files in R. I make sure the proteins are for the same organism and same strain, I remove dupelicate genes, and convert NCBI to uniprot or vice versa. 
+
+1. create a text file of the fasta files
+```
+ls > list_Ovarian_fasta.txt
+```
+
+
 ### Methods
 I am using Proteomics data from Ovarian cancer. The data was made available by the [CPTAC](https://cptac-data-portal.georgetown.edu/cptac/s/S020) consortium. The data was in mgf (mascot generic format) where each MS/MS dataset is a pair of mass and intensity values. [Here](http://www.matrixscience.com/help/data_file_help.html)
 
 In each file, there are 4 samples because the Mass spec was done with iTRAQ4. Each sample was labelled with a unique identifier and run through the mass spec. 
 
-**Creating the database**
-
-I used uniprot and NCBI to get fasta files for each bacteria, virus or fungus. I used NCBI for the different HPVs because NCBI had more of them. 
-I clean the fasta files in R. I make sure the proteins are for the same organism and same strain, I remove dupelicate genes, and convert NCBI to uniprot or vice versa. 
 
 
 **I start with mgf files**
