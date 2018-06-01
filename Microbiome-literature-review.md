@@ -13,13 +13,21 @@ These were found at high levels in cancer  Pediococcus Burkholderia, Sphingomona
 
 These were found often in ovarian cancer  Proteobacteria (52%), followed by Firmicutes (22%).
 
-Fungal findings:
+parasitic findings:
 Dipylidium
 Trichuris
 Leishmania 
 Trichinella
 Ascaris
 Trichomonas
+
+fungal
+Cladosporium
+Pneumocystis
+Acremonium
+Cladophialophora
+Malassezia
+Pleistophora
 
 found in matched normals but not in non matched controls Acanthamoeba, Naegleria, Taenia and Trichinella.
 
