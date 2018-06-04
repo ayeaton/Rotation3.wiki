@@ -1,6 +1,6 @@
 # Description of the pipeline
 
-This pipeline takes the scripts I got from Xuya and executes them in a few simple commands. 
+This pipeline takes the scripts I got from Xuya Wang and executes them in a few simple commands. 
 
 ## Step 1: The **parameters.txt** file
 The parameters used in this pipeline are specified in parameters.txt. Do not change the names of the parameters and do not delete any parameters. The value of specific parameters may be blank. It is a tab separated file. 
