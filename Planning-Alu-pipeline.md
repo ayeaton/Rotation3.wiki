@@ -16,18 +16,11 @@ cat hg38_genes_ref2.gtf aluY.gtf aluYa5.gtf aluYa8.gtf aluYb8a.gtf aluSx.gtf alu
 
 ## 2. I got the necessary fasta files
 
-**I did this wrong initially. I only need hg38.fa**
-The fasta files for each alu element was compiled from the consensus sequence from https://www.nature.com/articles/nrg798. 
-
-I only used elements where I had both .fa and .gtf. 
-
-aluY
-aluYa5
-aluYa8
-aluSg
-aluSx
+I did this wrong initially. I only need hg38.fa
 
 ## 3.  sort bam files 
+
+The internet said always sort your bam files. 
 
 ```
 #!/bin/bash
@@ -45,8 +38,9 @@ sortbampre=${bamf/%.bam/.sort}
 samtools sort $pathbam/$bamf $pathout/$sortbampre
 ```
 
-
 ## 4. convert sorted bams to fastq
+
+fastq are paired end reads.
 
 ```
 #!/bin/bash
@@ -68,11 +62,6 @@ module load star/2.4.5a
 toolpath=/local/apps/star/2.4.5a/bin/Linux_x86_64
 star_index_path=/ifs/home/ay1392/ROT3/star
 
-aluY_fasta=/ifs/home/ay1392/ROT3/aluY.fa
-aluYa5_fasta=/ifs/home/ay1392/ROT3/aluYa5.fa
-aluYa8_fasta=/ifs/home/ay1392/ROT3/aluYa8.fa
-aluSg_fasta=/ifs/home/ay1392/ROT3/aluSg.fa
-aluSx_fasta=/ifs/home/ay1392/ROT3/aluSx.fa
 hg38_genome=/ifs/home/ay1392/ROT3/hg38_genome.fa
 
 genes_alu_gtf=/ifs/home/ay1392/hg37_genes_Alu.gtf
@@ -121,11 +110,6 @@ star_index_path=/ifs/home/ay1392/ROT3/star
 path=/ifs/home/ay1392/ROT3/align_1_all_SJ.out.tab
 outputpath=/ifs/home/ay1392/ROT3/star_2
 
-aluY_fasta=/ifs/home/ay1392/ROT3/files_in_use/aluY.fa
-aluYa5_fasta=/ifs/home/ay1392/ROT3/files_in_use/aluYa5.fa
-aluYa8_fasta=/ifs/home/ay1392/ROT3/files_in_use/aluYa8.fa
-aluSg_fasta=/ifs/home/ay1392/ROT3/files_in_use/aluSg.fa
-aluSx_fasta=/ifs/home/ay1392/ROT3/files_in_use/aluSx.fa
 hg38_genome=/ifs/home/ay1392/ROT3/files_in_use/hg38.fa
 
 genes_alu_gtf=/ifs/home/ay1392/ROT3/files_in_use/hg38_genes_Alu.gtf
