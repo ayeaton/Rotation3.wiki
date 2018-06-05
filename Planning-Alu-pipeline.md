@@ -16,6 +16,7 @@ cat hg38_genes_ref2.gtf aluY.gtf aluYa5.gtf aluYa8.gtf aluYb8a.gtf aluSx.gtf alu
 
 ## 2. I got the necessary fasta files
 
+**I did this wrong initially. I only need hg38.fa**
 The fasta files for each alu element was compiled from the consensus sequence from https://www.nature.com/articles/nrg798. 
 
 I only used elements where I had both .fa and .gtf. 
