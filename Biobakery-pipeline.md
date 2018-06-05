@@ -11,5 +11,12 @@ Then I will run HuMaNn2 to get gene abundance info. I can use this info to look 
 
 grep -E "(s__)|(^ID)" merged_abundance_table.txt | grep -v "t__" | sed 's/^.*s__//g' > merged_abundance_table_species.txt
 
+## Knead data
 
+
+
+
+## Metaphlan 
+
+Metaphlan uses a database of around one million unique clade specific marker genes, identified from 17,000 reference genomes 
 
