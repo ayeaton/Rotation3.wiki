@@ -93,6 +93,7 @@ outputpath=/ifs/home/ay1392/ROT3/align_1.$fastq
 $toolpath/STAR --genomeDir $star_index_path --readFilesIn /ifs/home/ay1392/ROT3/fastq/$fastq --runThreadN 4 --outFilterMultimapScoreRange 1 --outFilterMultimapNmax 10 \
         --outFilterMismatchNmax 10 --alignIntronMax 500000 --alignMatesGapMax 1000000 --sjdbScore 2 --alignSJDBoverhangMin 1 \
         --genomeLoad NoSharedMemory --readFilesCommand cat --outFilterMatchNminOverLread 0.66 --outFilterScoreMinOverLread 0.6 \
+        --runRNGseed 777 --outMultimapperOrder Random --outSAMmultNmax 1 
         --sjdbOverhang 100 --outSAMstrandField intronMotif --outSAMtype None --outSAMmode None  --outFileNamePrefix $outputpath
 
 
@@ -161,9 +162,24 @@ intronMotif
 strand derived from the intron motif. Reads with inconsistent and/or
 non-canonical introns are filtered out.
 
+--runRNGseed
+default: 777
+int: random number generator seed.
 
+-outMultimapperOrder
+default: Old 2.4
+string: order of multimapping alignments in the output files
+Old 2.4
+quasi-random order used before 2.5.0
+Random
+random order of alignments for each multi-mapper. Read mates
+(pairs) are always adjacent, all alignment for each read stay together.
+This option will become default in the future releases.
 
-
+--outSAMmultNmax
+default: -1
+int: max number of multiple alignments for a read that will be output to the
+SAM/BAM files.
 
 
 ### Then concatenate the splice out puts
