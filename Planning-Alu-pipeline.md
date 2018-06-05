@@ -84,11 +84,81 @@ path=/ifs/home/ay1392/ROT3/
 fastq=$1
 outputpath=/ifs/home/ay1392/ROT3/align_1.$fastq
 
-$toolpath/STAR --genomeDir $star_index_path --readFilesIn /ifs/home/ay1392/ROT3/fastq/$fastq --runThreadN 4 --outFilterMultimapScoreRange 1 --outFilterMultimapNmax 20 \
+$toolpath/STAR --genomeDir $star_index_path --readFilesIn /ifs/home/ay1392/ROT3/fastq/$fastq --runThreadN 4 --outFilterMultimapScoreRange 1 --outFilterMultimapNmax 10 \
         --outFilterMismatchNmax 10 --alignIntronMax 500000 --alignMatesGapMax 1000000 --sjdbScore 2 --alignSJDBoverhangMin 1 \
-        --genomeLoad NoSharedMemory --readFilesCommand cat --outFilterMatchNminOverLread 0.33 --outFilterScoreMinOverLread 0.33 \
+        --genomeLoad NoSharedMemory --readFilesCommand cat --outFilterMatchNminOverLread 0.66 --outFilterScoreMinOverLread 0.6 \
         --sjdbOverhang 100 --outSAMstrandField intronMotif --outSAMtype None --outSAMmode None  --outFileNamePrefix $outputpath
+
+
+
 ```
+--outFilterMultimapScoreRange
+default: 1
+int: the score range below the maximum score for multimapping alignments
+
+--outFilterMultimapNmax
+default: 10
+int: read alignments will be output only if the read maps fewer than this value,
+otherwise no alignments will be output
+
+--outFilterMismatchNmax
+default: 10
+int: alignment will be output only if it has fewer mismatches than this value
+
+--alignIntronMax
+default: 0
+maximum intron size, if 0, max intron size will be determined by
+(2ˆwinBinNbits)*winAnchorDistNbins
+
+--alignMatesGapMax
+default: 0
+maximum gap between two mates, if 0, max intron gap will be determined by
+(2ˆwinBinNbits)*winAnchorDistNbins
+
+--sjdbScore 2
+int: extra alignment score for alignmets that cross database junctions
+
+--alignSJDBoverhangMin
+default: 3
+int>0: minimum overhang (i.e. block size) for annotated (sjdb) spliced
+alignments
+
+--readFilesCommand
+default: -
+string(s): command line to execute for each of the input file. This command
+should generate FASTA or FASTQ text and send it to stdout
+
+--outFilterMatchNminOverLread
+default: 0.66
+float: outFilterMatchNmin normalized to read length (sum of mates’ lengths
+for paired-end reads)
+
+--outFilterScoreMinOverLread
+default: 0.66
+float: outFilterScoreMin normalized to read length (sum of mates’ lengths for
+paired-end reads)
+
+--sjdbOverhang
+default: 0
+int>=0: length of the donor/acceptor sequence on each side of the junctions,
+ideally = (mate length - 1)
+if =0, splice junction database is not used
+sjdbScore 2
+int: extra alignment score for alignmets that cross database junctions
+
+--outSAMstrandField
+default: None
+string: Cufflinks-like strand field flag
+None
+not used
+intronMotif
+strand derived from the intron motif. Reads with inconsistent and/or
+non-canonical introns are filtered out.
+
+
+
+
+
 
 ### Then concatenate the splice out puts
 
