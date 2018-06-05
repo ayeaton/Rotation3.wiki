@@ -221,6 +221,20 @@ samtools view -b -f 0x2 Aligned.out.bam > Aligned.PEonly.bam
 
 ## 9. use HTSeq to quantify
 
+## get bigwig
+
+```
+bedtools genomecov -bga -ibam /ifs/data/proteomics/projects/Anna/Retrotransp-transcription/Ovarian/aluY/BAM/TCGA-24-1436-01A-01R-1566-13_rnaseq.bam > TCGA-24-1436-01A-01R-1566-13_rnaseq.bedgraph
+
+```
+
+```
+LC_COLLATE=C sort -k1,1 -k2,2n TCGA-24-1436-01A-01R-1566-13_rnaseq.bedgraph > TCGA-24-1436-01A-01R-1566-13_rnaseq_sorted.bedgraph
+```
+```
+bedGraphToBigWig TCGA-24-1436-01A-01R-1566-13_rnaseq_sorted.bedgraph hg18.chrom.sizes TCGA-24-1436-01A-01R-1566-13_rnaseq_sorted.bigwig
+```
+
 ## 10. for Alus that have more than some cutoff aligned, go to sitepro step in the cistrome pipeline on galaxy and determine if it should be kept or not. 
 
 ## 11. The output is the quantification of all annotated genes, and Alu that pass both thresholds
