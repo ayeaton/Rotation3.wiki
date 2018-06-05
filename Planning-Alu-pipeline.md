@@ -214,6 +214,11 @@ recreate_index.sh (END)
 
 ## 8. Align read using this new index 
 
+
+## filter out orpahns
+
+samtools view -b -f 0x2 Aligned.out.bam > Aligned.PEonly.bam
+
 ## 9. use HTSeq to quantify
 
 ## 10. for Alus that have more than some cutoff aligned, go to sitepro step in the cistrome pipeline on galaxy and determine if it should be kept or not. 
