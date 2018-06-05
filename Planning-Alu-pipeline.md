@@ -22,6 +22,12 @@ I did this wrong initially. I only need hg38.fa
 
 The internet said always sort your bam files. 
 
+I used this code:
+
+samtools view test.bam | awk '{print length($10)}' | head -1000 | sort -u 
+
+to get read length. it was 75
+
 ```
 #!/bin/bash
 #$ -S /bin/bash
