@@ -240,6 +240,10 @@ bedtools intersect -wb -a coverage.bdg -b transcripts.bed
 
 ```
 
+```
+gtf2bed < alu.gtf > alu.bed
+
+```
 
 ## 10. for Alus that have more than some cutoff aligned, go to sitepro step in the cistrome pipeline on galaxy and determine if it should be kept or not. 
 
