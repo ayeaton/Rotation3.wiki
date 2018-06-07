@@ -70,6 +70,11 @@ Bifidobacterium sp, Eubacteria
 Fusobacterium nucleatum, Enterobacteriaceae, Methanobrevibacter (Archaea, Methanobacteriales)
 ADENOMA: Blautia, Ruminococcus, Clostridium, Lachnospiraceae; CARCINOMA: Fusobacterium, Bacteroides, Phascolarctobacterium, Porphyromonas
 
+***MingsongmKang Alberto Martin Microbiome and colorectal cancer: Unraveling host-microbiota interactions in colitis-associated colorectal cancer development***
+
+
+
+
 
 Fusobacterium and Providencia, Streptococcus bovis ****M Champer  AM Wong  J Champer  IL Brito  PW Messer  JY Hou  JD Wright The role of the vaginal microbiome in gynaecological cancer
  ****
