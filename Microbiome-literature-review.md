@@ -96,6 +96,13 @@ Proteobacteia
 
 ****Ju Chen Elise, Pitmon Kepeng Wang, Microbiome, inflammation and colorectal cancer****
 
+Helicobacter hepaticus
+Enterotoxigenic Bacteroides fragilis 
+B. fragilis
+Fusobacterium nucleatum
+Peptostreptococcus anaerobius
+Enterococcus faecalis
+
 
 
 ## Vagina
