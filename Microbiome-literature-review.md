@@ -105,6 +105,17 @@ Enterococcus faecalis
 
 **Rachel V. Purcell, Martina Visnovska, Patrick J. Biggs, Sebastian Schmeier & Frank A. Frizelle Distinct gut microbiome patterns associate with consensus molecular subtypes of colorectal cancer**
 
+Fusobacterium hwasookii
+Porphyromonas gingivalis
+Selenomas 
+Prevotella
+Parvimonas micra
+Peptostreptococcus stomatis
+F. nucleatum
+P. stomatis
+Selenomonas sp
+
+
 
 ## Vagina
 
