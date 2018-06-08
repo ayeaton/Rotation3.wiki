@@ -36,7 +36,7 @@ found in matched normals but not in non matched controls Acanthamoeba, Naegleria
 
 
 
-****Aadra P. Bhatt PhD  Matthew R. Redinbo PhD  Scott J. Bultman PhD The role of the microbiome in cancer development and therapy****
+**Aadra P. Bhatt PhD  Matthew R. Redinbo PhD  Scott J. Bultman PhD The role of the microbiome in cancer development and therapy**
 
 **Breast** Urbaniak C, Gloor GB, Brackstone M, Scott L, Tangney M, Reid G. The microbiota of breast tissue and its association with breast cancer. Appl Environ Microbiol. 2016;82:5039‐5048.
 Bacillus
@@ -60,7 +60,7 @@ https://www.cancer.org/cancer/colon-rectal-cancer/about/what-is-colorectal-cance
 Colorectal cancer: cancer in colon or rectum. Most are adenocarcinomas. These cancer cells are abnormal mucous making cells. 
 
 
-****Aadra P. Bhatt PhD  Matthew R. Redinbo PhD  Scott J. Bultman PhD The role of the microbiome in cancer development and therapy****
+**Aadra P. Bhatt PhD  Matthew R. Redinbo PhD  Scott J. Bultman PhD The role of the microbiome in cancer development and therapy**
 
 Increased in colon:
 Fusobacterium
@@ -70,7 +70,7 @@ Bifidobacterium sp, Eubacteria
 Fusobacterium nucleatum, Enterobacteriaceae, Methanobrevibacter (Archaea, Methanobacteriales)
 ADENOMA: Blautia, Ruminococcus, Clostridium, Lachnospiraceae; CARCINOMA: Fusobacterium, Bacteroides, Phascolarctobacterium, Porphyromonas
 
-***MingsongmKang Alberto Martin Microbiome and colorectal cancer: Unraveling host-microbiota interactions in colitis-associated colorectal cancer development***
+**MingsongmKang Alberto Martin Microbiome and colorectal cancer: Unraveling host-microbiota interactions in colitis-associated colorectal cancer development**
 
 Firmicutes
 Bacteroidetes
@@ -94,7 +94,7 @@ Firmicutes
 Clostridia
 Proteobacteia
 
-****Ju Chen Elise, Pitmon Kepeng Wang, Microbiome, inflammation and colorectal cancer****
+**Ju Chen Elise, Pitmon Kepeng Wang, Microbiome, inflammation and colorectal cancer**
 
 Helicobacter hepaticus
 Enterotoxigenic Bacteroides fragilis 
@@ -103,7 +103,7 @@ Fusobacterium nucleatum
 Peptostreptococcus anaerobius
 Enterococcus faecalis
 
-
+**Leah Guthrie, Sanchit Gupta, Johanna Daily & Libusha Kelly Human microbiome signatures of differential colorectal cancer drug metabolism**
 
 ## Vagina
 
