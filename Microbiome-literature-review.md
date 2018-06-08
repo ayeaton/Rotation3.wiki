@@ -103,7 +103,8 @@ Fusobacterium nucleatum
 Peptostreptococcus anaerobius
 Enterococcus faecalis
 
-**Leah Guthrie, Sanchit Gupta, Johanna Daily & Libusha Kelly Human microbiome signatures of differential colorectal cancer drug metabolism**
+**Rachel V. Purcell, Martina Visnovska, Patrick J. Biggs, Sebastian Schmeier & Frank A. Frizelle Distinct gut microbiome patterns associate with consensus molecular subtypes of colorectal cancer**
+
 
 ## Vagina
 
