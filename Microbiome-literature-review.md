@@ -72,6 +72,27 @@ ADENOMA: Blautia, Ruminococcus, Clostridium, Lachnospiraceae; CARCINOMA: Fusobac
 
 ***MingsongmKang Alberto Martin Microbiome and colorectal cancer: Unraveling host-microbiota interactions in colitis-associated colorectal cancer development***
 
+Firmicutes
+Bacteroidetes
+Proteobacteria
+Verrucomicrobia
+Actinobacteria
+Salmonella typhimurium 
+Helicobacter
+E.coli
+Mycobacterium avium
+Salmonella enterica
+Enterohepatic Helicobacter
+Bacteroides fragilis
+Fusobacterium nucleatum
+Enterococcus faecalis
+Clostridium septicum
+H. pylori
+Enterobacteriaceae
+Bacilli
+Firmicutes
+Clostridia
+Proteobacteia
 
 
 
