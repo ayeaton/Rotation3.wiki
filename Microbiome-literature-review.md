@@ -97,8 +97,8 @@ Proteobacteia
 
 
 
-Fusobacterium and Providencia, Streptococcus bovis ****M Champer  AM Wong  J Champer  IL Brito  PW Messer  JY Hou  JD Wright The role of the vaginal microbiome in gynaecological cancer
- ****
+***M Champer  AM Wong  J Champer  IL Brito  PW Messer  JY Hou  JD Wright The role of the vaginal microbiome in gynaecological canc***
+Fusobacterium and Providencia, Streptococcus bovis 
 
 ETC -- its a review
 
