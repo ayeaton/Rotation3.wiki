@@ -63,31 +63,52 @@ Colorectal cancer: cancer in colon or rectum. Most are adenocarcinomas. These ca
 **Aadra P. Bhatt PhD  Matthew R. Redinbo PhD  Scott J. Bultman PhD The role of the microbiome in cancer development and therapy**
 
 Increased in colon:
-Fusobacterium
-Proteobacteria, Dorea spp., Faecalibacterium spp.
-30 Genera, including: Acidovorax, Aquabacterium, Cloacibacterium, Helicobacter, Lactococcus, Lactobacillus, Pseudomonas
-Bifidobacterium sp, Eubacteria
-Fusobacterium nucleatum, Enterobacteriaceae, Methanobrevibacter (Archaea, Methanobacteriales)
-ADENOMA: Blautia, Ruminococcus, Clostridium, Lachnospiraceae; CARCINOMA: Fusobacterium, Bacteroides, Phascolarctobacterium, Porphyromonas
+Fusobacterium  Y
+_Proteobacteria -phylum including  Escherichia, Salmonella, Vibrio, Helicobacter, Yersinia, Legionellales, _
+
+Dorea spp. Y
+Faecalibacterium spp. Y
+
+_30 Genera, including: Acidovorax, Aquabacterium, Cloacibacterium, Helicobacter, Lactococcus, Lactobacillus, Pseudomonas_
+
+Bifidobacterium sp Y
+
+Eubacteria
+Fusobacterium nucleatum Y
+_Enterobacteriaceae_ 
+___Methanobrevibacter___ (Archaea, Methanobacteriales)
+
+ADENOMA: 
+Blautia Y
+Ruminococcus Y
+Clostridium Y
+Lachnospiraceae Y
+
+
+CARCINOMA: 
+Fusobacterium nucleatum Y
+Bacteroides Y
+Phascolarctobacterium Y
+Porphyromonas Y
 
 **MingsongmKang Alberto Martin Microbiome and colorectal cancer: Unraveling host-microbiota interactions in colitis-associated colorectal cancer development**
 
-Firmicutes
-Bacteroidetes
-Proteobacteria
-Verrucomicrobia
-Actinobacteria
-Salmonella typhimurium 
-Helicobacter
-E.coli
-Mycobacterium avium
-Salmonella enterica
-Enterohepatic Helicobacter
-Bacteroides fragilis
-Fusobacterium nucleatum
-Enterococcus faecalis
-Clostridium septicum
-H. pylori
+_Firmicutes_
+_Bacteroidetes_
+_Proteobacteria_
+Verrucomicrobia Y
+Actinobacteria Y
+Salmonella typhimurium Y
+Helicobacter pyloru Y
+E.coli Y
+Mycobacterium avium Y
+Salmonella enterica Y
+_Enterohepatic Helicobacter_
+Bacteroides fragilis Y
+Fusobacterium nucleatum Y
+Enterococcus faecalis Y
+_Clostridium septicum_
+H. pylori Y
 Enterobacteriaceae
 Bacilli
 Firmicutes
@@ -96,24 +117,24 @@ Proteobacteia
 
 **Ju Chen Elise, Pitmon Kepeng Wang, Microbiome, inflammation and colorectal cancer**
 
-Helicobacter hepaticus
-Enterotoxigenic Bacteroides fragilis 
-B. fragilis
-Fusobacterium nucleatum
-Peptostreptococcus anaerobius
-Enterococcus faecalis
+Helicobacter hepaticus Y
+Enterotoxigenic Bacteroides fragilis  Y
+B. fragilis Y
+Fusobacterium nucleatum Y
+Peptostreptococcus anaerobius Y
+Enterococcus faecalis Y
 
 **Rachel V. Purcell, Martina Visnovska, Patrick J. Biggs, Sebastian Schmeier & Frank A. Frizelle Distinct gut microbiome patterns associate with consensus molecular subtypes of colorectal cancer**
 
-Fusobacterium hwasookii
-Porphyromonas gingivalis
-Selenomas 
-Prevotella
-Parvimonas micra
-Peptostreptococcus stomatis
-F. nucleatum
-P. stomatis
-Selenomonas sp
+Fusobacterium hwasookii Y
+Porphyromonas gingivalis Y
+_Selenomas_ 
+Prevotella Y
+Parvimonas micra Y
+Peptostreptococcus stomatis Y
+F. nucleatum Y
+P. stomatis Y
+Selenomonas sp Y
 
 
 
