@@ -245,6 +245,11 @@ gtf2bed < alu.gtf > alu.bed
 
 ```
 
+```
+ grep -vE "(random|chrU|alt|Un)" alu_flank_startwindowb.bed > alu_flank_startwindowb_clean.bed
+```
+
+
 ## 10. for Alus that have more than some cutoff aligned, go to sitepro step in the cistrome pipeline on galaxy and determine if it should be kept or not. 
 
 ## 11. The output is the quantification of all annotated genes, and Alu that pass both thresholds
