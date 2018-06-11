@@ -257,7 +257,9 @@ sed 's/^/chr/' alu_flank_startwindowb_clean.bed > alu_flank_startwindowb_clean.b
 paste alu_startwindow_b_inter.bed alu_mid_b_inter.bed alu_endwindow_b_inter.bed| awk '{print $1 $4 
 ```
 
-
+```
+awk '{print $0, $5 "-" $6}' alu_mid_b_inter.bed > test
+```
 
 ## 10. for Alus that have more than some cutoff aligned, go to sitepro step in the cistrome pipeline on galaxy and determine if it should be kept or not. 
 
