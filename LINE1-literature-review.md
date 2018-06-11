@@ -6,4 +6,6 @@
 
 
 
-**Kathleen H. Burns Transposable elements in cancer**
+**Kathleen H. Burns Transposable elements in cancer  https://www.nature.com/articles/nrc.2017.35**
+
+**Long Interspersed Element-1 Protein Expression Is a Hallmark of Many Human Cancers  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005969/**
