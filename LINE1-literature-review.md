@@ -9,3 +9,9 @@
 **Kathleen H. Burns Transposable elements in cancer  https://www.nature.com/articles/nrc.2017.35**
 
 **Long Interspersed Element-1 Protein Expression Is a Hallmark of Many Human Cancers  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005969/**
+
+**Martin S Taylor, Ilya Altukhov, Kelly R Molloy, Paolo Mita, Hua Jiang, Emily M Adney, Aleksandra Wudzinska, Sana Badri, Dmitry Ischenko, George Eng, Kathleen H Burns, David Fenyö, Brian T Chait, Dmitry Alexeev, Michael P Rout, Jef D Boeke, John LaCava  Dissection of affinity captured LINE-1 macromolecular complexes**
+
+* ORFo -- 71 amino acid peptide 
+* many proteins pulled down in L1 affinity capture
+
