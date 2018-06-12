@@ -265,6 +265,118 @@ awk '{print $0, $5 "-" $6}' alu_mid_b_inter.bed > test
 sort -n -k22 pasted.bed > pasted_sort.bed
 ```
 
+## cleaned
+
+get alu.bed
+```
+gtf2bed < alu.gtf > alu.bed
+```
+
+This is what is looks like
+```
+chr1    39623   39924   AluSx   2292.000000     +       hg38_rmsk       exon    .       gene_id "AluSx"; transcript_id "AluSx_dup21"; 
+chr1    90920   91213   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24"; 
+chr1    94819   95080   AluY    1886.000000     -       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup25"; 
+chr1    101821  102122  AluSx   2124.000000     +       hg38_rmsk       exon    .       gene_id "AluSx"; transcript_id "AluSx_dup22"; 
+chr1    121269  121565  AluY    2565.000000     -       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup26"; 
+chr1    129382  129675  AluSx   1924.000000     -       hg38_rmsk       exon    .       gene_id "AluSx"; transcript_id "AluSx_dup23"; 
+chr1    129998  130313  AluSg   2171.000000     +       hg38_rmsk       exon    .       gene_id "AluSg"; transcript_id "AluSg_dup6"; 
+chr1    134065  134374  AluSg   2065.000000     -       hg38_rmsk       exon    .       gene_id "AluSg"; transcript_id "AluSg_dup7"; 
+chr1    147161  147431  AluSx   1872.000000     +       hg38_rmsk       exon    .       gene_id "AluSx"; transcript_id "AluSx_dup24"; 
+chr1    175165  175478  AluSx   2396.000000     +       hg38_rmsk       exon    .       gene_id "AluSx"; transcript_id "AluSx_dup25"; 
+chr1    259773  260073  AluY    2411.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup27"; 
+chr1    267497  267793  AluY    2496.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup28";
+```
+
+run add_flanks.bash
+```
+while IFS=$'\t' read chr start end alu score strand source type dot geneIDtranscID unused; do 
+        start_window=$((start - 200))
+        end_window=$((end + 200)) 
+
+        echo 0
+        echo $start
+        echo $start_window
+        echo $end
+        echo $end_window
+        echo 0
+
+        echo -e "$chr\t$start_window\t$start\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_flank_startwindowc.bed
+        echo -e "$chr\t$start\t$end\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_flank_midc.bed
+        echo -e "$chr\t$end\t$end_window\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_flank_endwindowc.bed
+        echo -e "$chr\t$start_window\t$end_window\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_flank_arch_200c.bed
+
+done < /ifs/home/ay1392/ROT3/files_in_use/alu_new.bed
+```
+
+Remove alt, and random etc 
+
+```
+grep -vE "(random|chrU|alt|Un)" alu_flank_startwindowb.bed > alu_flank_startwindowb_clean.bed
+```
+
+Intersect each position start, mid, end, with the bam file
+
+```
+bedtools intersect -wb -a coverage.bam -b transcripts.bed
+```
+
+paste the chr and range together using combine_columns.bash
+
+```
+awk '{print $0, $5 "-" $6}' alu_mid_b_inter.bed > test
+```
+
+Then get averages for reads within the window using collapse_dupelicate.bahs
+
+```
+awk '
+    NR>1{
+        arr[$18]   += $4
+        count[$18] += 1
+        chr[$18] = $5
+        start[$18] = $6
+        end[$18] = $7
+        alu[$18] = $8
+        alu_sub[$18] = $17
+        
+    }
+    END{
+        for (a in arr) {
+            print chr[a] "      " start[a] "    " end[a] "      " alu[a] "      " alu_sub[a] "  " a "   " arr[a] / count[a] > "collapsed_mid.bed"
+        }
+    }
+' alu_mid_comb.bed
+```
+
+Then resort by chr and pos using sort.bahs
+
+```
+sort -k1,1 -k2,2n collapsed_startwindow.bed > alu_startwindow_comb_sort.bed
+sort -k1,1 -k2,2n collapsed_endwindow.bed > alu_endwindow_comb_sort.bed
+sort -k1,1 -k2,2n collapsed_mid.bed > alu_mid_comb_sort.bed
+```
+
+Then use paste.bash to paste the three togehter
+
+```
+paste alu_startwindow_comb_sort.bed alu_mid_comb_sort.bed alu_startwindow_comb_sort.bed|awk '{ \
+if($21 == 0)  
+        print $1 "      " $2 "  " $3 "  " \
+        $4 "    " $5 "  " $6 "  " $7 "  " $8 "  "$9 "   " $10 " " $11 " " $12 " " $13 " " $14 " "$15 "  " $16 " "$17 "  " $18 " " $19 " " $20 " " $21 " " $14 > "pasted2.bed" ;
+else
+        print $1 "      " $2 "  " $3 "  " \
+        $4 "    " $5 "  " $6 "  " $7 "  " $8 "  "$9 "   " $10 " " $11 " " $12 " " $13 " " $14 " "$15 "  " $16 " "$17 "  " $18 " " $19 " " $20 " " $21 " " $14/(($7 + $21)/2) > "pasted2.bed" ;
+}'  
+
+```
+
+Then sort by entry 22
+
+```
+sort -k22 X > Y
+```
+
 
 ## 10. for Alus that have more than some cutoff aligned, go to sitepro step in the cistrome pipeline on galaxy and determine if it should be kept or not. 
 
