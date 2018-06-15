@@ -54,3 +54,14 @@ Rothia_unclassified"                                      "Propionibacterium_acn
 [47] "Tomato_mosaic_virus"                                      "Begomovirus_associated_DNA_III"                          
 [49] "Tomato_yellow_leaf_curl_Vietnam_virus_satellite_DNA_beta"
 ```
+
+I could find proteins for most of them using uniprot. I couldnt find six of them. 
+
+```
+c2likevirus
+roseolovirus
+bombyx_mori_nucleopolyhedrovirus
+orthohepadnavirus
+avian carcinoma virus
+begomovirus_associated_DNA_III
+```
