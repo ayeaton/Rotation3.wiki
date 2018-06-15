@@ -65,3 +65,18 @@ orthohepadnavirus
 avian carcinoma virus
 begomovirus_associated_DNA_III
 ```
+
+
+* c2likevirus is a genus of viruses in the family Siphoviridae. Bacteria are the natural host. One of the species is Lactococcus phage. so I used that. 
+
+* roseolovirus is a genus of viruses in the order Herpesvirales. Humans are the natural host. HHV-6 is one of the species so I used that. 
+
+* bombyx_mori_nucleopolyhedrovirus is a baculovirus that infects silkworms. What. I found it in uniprot actually
+
+* orthohepadnavirus is a genus of viruses in the family Hepadnaviridae. Humans and mammals are natural hosts. I used Hep B
+
+* avian carcinoma virus selected proteins by hand
+
+* begomovirus_associated_DNA_III is a satellite nucleic acid. I wont find proteins
+
+
