@@ -25,7 +25,7 @@ This is the step where the algorithm maps to human, and keeps those reads that d
 Metaphlan uses a database of around one million unique clade specific marker genes, identified from 17,000 reference genomes 
 
 
-## I ran both steps, and got an abundance table out. There were 49 taxa that were identified. 
+## I ran both steps, and got an abundance table out. There were 49 taxa that were identified. COLON
 
 ```
 Rothia_unclassified"                                      "Propionibacterium_acnes"                                 
