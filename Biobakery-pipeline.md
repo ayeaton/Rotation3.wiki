@@ -24,3 +24,33 @@ This is the step where the algorithm maps to human, and keeps those reads that d
 
 Metaphlan uses a database of around one million unique clade specific marker genes, identified from 17,000 reference genomes 
 
+
+## I ran both steps, and got an abundance table out. There were 49 taxa that were identified. 
+
+```
+Rothia_unclassified"                                      "Propionibacterium_acnes"                                 
+ [3] "Gardnerella_vaginalis"                                    "Atopobium_vaginae"                                       
+ [5] "Odoribacter_unclassified"                                 "Parabacteroides_unclassified"                            
+ [7] "Prevotella_amnii"                                         "Prevotella_oris"                                         
+ [9] "Prevotella_timonensis"                                    "Clostridium_clostridioforme"                             
+[11] "Clostridium_symbiosum"                                    "Parvimonas_unclassified"                                 
+[13] "Ruminococcus_torques"                                     "Peptostreptococcus_unclassified"                         
+[15] "Subdoligranulum_unclassified"                             "Fusobacterium_nucleatum"                                 
+[17] "Leptotrichia_unclassified"                                "Rhodopseudomonas_unclassified"                           
+[19] "Burkholderia_unclassified"                                "Comamonas_unclassified"                                  
+[21] "Desulfovibrio_desulfuricans"                              "Campylobacter_ureolyticus"                               
+[23] "Escherichia_coli"                                         "Escherichia_unclassified"                                
+[25] "Enhydrobacter_aerosaccus"                                 "Pseudomonas_unclassified"                                
+[27] "Treponema_maltophilum"                                    "Treponema_socranskii"                                    
+[29] "Saccharomyces_cerevisiae"                                 "C2likevirus_unclassified"                                
+[31] "Propionibacterium_phage_P100_A"                           "Propionibacterium_phage_P104A"                           
+[33] "Propionibacterium_phage_PAD20"                            "Roseolovirus_unclassified"                               
+[35] "Human_adenovirus_D"                                       "Bombyx_mori_nucleopolyhedrovirus"                        
+[37] "Oryza_sativa_endornavirus"                                "Orthohepadnavirus_unclassified"                          
+[39] "Calla_lily_latent_virus"                                  "Dasheen_mosaic_virus"                                    
+[41] "Pepper_mottle_virus"                                      "Soybean_mosaic_virus"                                    
+[43] "Watermelon_mosaic_virus"                                  "Avian_carcinoma_virus"                                   
+[45] "Fujinami_sarcoma_virus"                                   "Murine_osteosarcoma_virus"                               
+[47] "Tomato_mosaic_virus"                                      "Begomovirus_associated_DNA_III"                          
+[49] "Tomato_yellow_leaf_curl_Vietnam_virus_satellite_DNA_beta"
+```
