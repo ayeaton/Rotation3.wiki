@@ -80,3 +80,5 @@ begomovirus_associated_DNA_III
 * begomovirus_associated_DNA_III is a satellite nucleic acid. I wont find proteins
 
 
+## I am removing al unclassified and putative proteins in the first run. Then I will include them all. 
+
