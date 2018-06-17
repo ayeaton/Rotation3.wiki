@@ -113,5 +113,7 @@ begomovirus_associated_DNA_III
 
 Propionibacterium_granulosum is the same as Cutibacterium granulosum
 
+Peptoniphilus Rhinitis nothing fror this guy
+
 ## I am removing al unclassified and putative proteins in the first run. Then I will include them all. 
 
