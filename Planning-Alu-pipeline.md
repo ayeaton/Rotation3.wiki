@@ -301,10 +301,10 @@ while IFS=$'\t' read chr start end alu score strand source type dot geneIDtransc
         echo $end_window
         echo 0
 
-        echo -e "$chr\t$start_window\t$start\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_flank_startwindowc.bed
-        echo -e "$chr\t$start\t$end\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_flank_midc.bed
-        echo -e "$chr\t$end\t$end_window\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_flank_endwindowc.bed
-        echo -e "$chr\t$start_window\t$end_window\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_flank_arch_200c.bed
+        echo -e "$chr\t$start_window\t$start\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_leading_flank350.bed
+        echo -e "$chr\t$start\t$end\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_meat350.bed
+        echo -e "$chr\t$end\t$end_window\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_trailing_flank350.bed
+        echo -e "$chr\t$start_window\t$end_window\t$alu\t$score\t$strand\t$source\t$type\t$dot\t$geneIDtranscID" >> /ifs/home/ay1392/ROT3/files_in_use/alu_arch350.bed
 
 done < /ifs/home/ay1392/ROT3/files_in_use/alu_new.bed
 ```
