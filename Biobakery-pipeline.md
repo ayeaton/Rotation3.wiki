@@ -80,5 +80,38 @@ begomovirus_associated_DNA_III
 * begomovirus_associated_DNA_III is a satellite nucleic acid. I wont find proteins
 
 
+## From Ovarian
+```
+[1] "Micrococcus_luteus"             "Rothia_dentocariosa"           
+ [3] "Rothia_unclassified"            "Propionibacterium_acnes"       
+ [5] "Propionibacterium_granulosum"   "Gardnerella_vaginalis"         
+ [7] "Riemerella_unclassified"        "Sphingobacterium_unclassified" 
+ [9] "Deinococcus_unclassified"       "Bacillus_pumilus"              
+[11] "Staphylococcus_caprae_capitis"  "Staphylococcus_hominis"        
+[13] "Aerococcus_viridans"            "Weissella_unclassified"        
+[15] "Streptococcus_salivarius"       "Streptococcus_sanguinis"       
+[17] "Finegoldia_magna"               "Peptoniphilus_rhinitidis"      
+[19] "Veillonella_unclassified"       "Caulobacter_unclassified"      
+[21] "Rhodospirillum_unclassified"    "Ralstonia_unclassified"        
+[23] "Thiomonas_unclassified"         "Comamonas_unclassified"        
+[25] "Neisseria_flavescens"           "Neisseria_meningitidis"        
+[27] "Neisseria_unclassified"         "Enterobacter_cloacae"          
+[29] "Escherichia_coli"               "Escherichia_unclassified"      
+[31] "Proteus_mirabilis"              "Halomonas_unclassified"        
+[33] "Acinetobacter_johnsonii"        "Acinetobacter_junii"           
+[35] "Acinetobacter_lwoffii"          "Acinetobacter_unclassified"    
+[37] "Acinetobacter_ursingii"         "Enhydrobacter_aerosaccus"      
+[39] "Pseudomonas_alcaliphila"        "Pseudomonas_mendocina"         
+[41] "Pseudomonas_unclassified"       "Pseudoxanthomonas_unclassified"
+[43] "Stenotrophomonas_maltophilia"   "Eimeria_tenella"               
+[45] "Eremothecium_unclassified"      "C2likevirus_unclassified"      
+[47] "Propionibacterium_phage_P100_A" "Propionibacterium_phage_PAS50" 
+[49] "Human_adenovirus_B"             "Human_adenovirus_D"            
+[51] "Dasheen_mosaic_virus"           "Avian_myelocytomatosis_virus"  
+[53] "Murine_osteosarcoma_virus"      "Porcine_type_C_oncovirus"      
+```
+
+Propionibacterium_granulosum is the same as Cutibacterium granulosum
+
 ## I am removing al unclassified and putative proteins in the first run. Then I will include them all. 
 
