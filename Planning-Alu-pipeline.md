@@ -239,6 +239,11 @@ bedGraphToBigWig TCGA-24-1436-01A-01R-1566-13_rnaseq_sorted.bedgraph hg18.chrom.
 bedtools intersect -wb -a coverage.bdg -b transcripts.bed
 
 ```
+remove chr
+```
+cat alu_meat350.bed | sed 's/^chr//' > alu_meat350_nchr.bed
+```
+
 
 ```
 gtf2bed < alu.gtf > alu.bed
