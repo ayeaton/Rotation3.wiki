@@ -136,4 +136,4 @@ Then I [created three bed files](../tree/master/alu_pipeline/add_flanks.bash). O
 Then I use the [alu pipeline.](../tree/master/alu_pipeline/alu_pipe.sh). 
 
 
-The[first step](../tree/master/alu_pipeline/intersect.sh) of the pipeline i
+The [first step](../tree/master/alu_pipeline/intersect.sh) of the pipeline is to create a bedgraph from the bam file, then to get the number of reads that are found within the Alu segment, the leading segment and the trailing segment. 
