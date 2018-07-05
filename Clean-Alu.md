@@ -36,4 +36,4 @@ They were 75 bp long. It would have been nice if they were longer, but what are 
 These samples were thankfully both sequenced with paired end reads. I converted the sorted [bam files to fastq files](../tree/master/alu_pipeline/bamtofastq.sh). 
 
 Then I start aligning using STAR. I align using 2-pass mapping. The first pass is to collect the splice junctions found, maybe there are novel ones. Then the second pass is to map using those found splice junctions. 
-So first, I create a [star index](../tree/master/alu_pipeline/create_index1.sh). Then I [align using that index](../tree/master/alu_pipeline/create_index1.sh). For every 
+So first, I create a [star index](../tree/master/alu_pipeline/create_index1.sh). Then I [align using that index](../tree/master/alu_pipeline/create_index1.sh). For every sample, there is a file with the splice junctions found. I concatenate all of these files into one, and use it in the [creation of the next index](../tree/master/alu_pipeline/create_index2.sh). Then, I [align using this index](../tree/master/alu_pipeline/align2.sh). The output is 
