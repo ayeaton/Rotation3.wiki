@@ -42,10 +42,61 @@ Before I go into the Alu specific portion of the pipeline, let me write about th
 
 These are the parameters I used:
 ```
-toolpath/STAR --genomeDir $star_index_path --readFilesIn /ifs/home/ay1392/ROT3/fastq/$fastq --runThreadN 4 --outFilterMultimapScoreRange 1 --outFilterMultimapNmax 10 \
-        --outFilterMismatchNmax 10 --alignIntronMax 500000 --alignMatesGapMax 1000000 --sjdbScore 2 --alignSJDBoverhangMin 1 \
-        --genomeLoad NoSharedMemory --readFilesCommand cat --outFilterMatchNminOverLread 0.66 --outFilterScoreMinOverLread 0.6 \
-        --runRNGseed 777 --outMultimapperOrder Random --outSAMmultNmax 1 
-        --sjdbOverhang 100 --outSAMstrandField intronMotif --outSAMtype None --outSAMmode None  --outFileNamePrefix $outputpath
+toolpath/STAR --genomeDir $star_index_path \
+--readFilesIn /ifs/home/ay1392/ROT3/fastq/$fastq \
+--runThreadN 4 --outFilterMultimapScoreRange 1 \
+--outFilterMultimapNmax 10 \
+--outFilterMismatchNmax 10 \
+--alignIntronMax 500000 \
+--alignMatesGapMax 1000000 \
+--sjdbScore 2 \
+--alignSJDBoverhangMin 1 \
+--genomeLoad NoSharedMemory \
+--readFilesCommand cat \
+--outFilterMatchNminOverLread 0.66 \
+--outFilterScoreMinOverLread 0.6 \
+--runRNGseed 777 \
+--outMultimapperOrder Random \
+--outSAMmultNmax 1 \
+--sjdbOverhang 100 \
+--outSAMstrandField intronMotif \
+--outSAMtype None \
+--outSAMmode None  \
+--outFileNamePrefix $outputpath
 
 ```
+--outFilterMultimapScoreRange default: 1 int: the score range below the maximum score for multimapping alignments
+
+--outFilterMultimapNmax default: 10 int: read alignments will be output only if the read maps fewer than this value, otherwise no alignments will be output
+
+--outFilterMismatchNmax default: 10 int: alignment will be output only if it has fewer mismatches than this value
+
+--alignIntronMax default: 0 maximum intron size, if 0, max intron size will be determined by (2ˆwinBinNbits)*winAnchorDistNbins
+
+--alignMatesGapMax default: 0 maximum gap between two mates, if 0, max intron gap will be determined by (2ˆwinBinNbits)*winAnchorDistNbins
+
+--sjdbScore 2 int: extra alignment score for alignmets that cross database junctions
+
+--alignSJDBoverhangMin default: 3 int>0: minimum overhang (i.e. block size) for annotated (sjdb) spliced alignments
+
+--readFilesCommand default: - string(s): command line to execute for each of the input file. This command should generate FASTA or FASTQ text and send it to stdout
+
+--outFilterMatchNminOverLread default: 0.66 float: outFilterMatchNmin normalized to read length (sum of mates’ lengths for paired-end reads)
+
+--outFilterScoreMinOverLread default: 0.66 float: outFilterScoreMin normalized to read length (sum of mates’ lengths for paired-end reads)
+
+--sjdbOverhang default: 0 int>=0: length of the donor/acceptor sequence on each side of the junctions, ideally = (mate length - 1) if =0, splice junction database is not used sjdbScore 2 int: extra alignment score for alignmets that cross database junctions
+
+--outSAMstrandField default: None string: Cufflinks-like strand field flag None not used intronMotif strand derived from the intron motif. Reads with inconsistent and/or non-canonical introns are filtered out.
+
+--runRNGseed default: 777 int: random number generator seed.
+
+-outMultimapperOrder default: Old 2.4 string: order of multimapping alignments in the output files Old 2.4 quasi-random order used before 2.5.0 Random random order of alignments for each multi-mapper. Read mates (pairs) are always adjacent, all alignment for each read stay together. This option will become default in the future releases.
+
+--outSAMmultNmax default: -1 int: max number of multiple alignments for a read that will be output to the SAM/BAM files.
+
+
+
+The way I am mapping, I allow reads that map to multiple regions because I figured that Alu is very repetitive and some reads will map to other Alu regions as well. I allow for up to 10 mismatches, it was a default parameter, but I figured that it was okay because I wanted reads to map to Alu and would take a hit in the accuracy of the specific Alu loci as a trade off. If I were to do it again, I might reduce this number. 
+
+
