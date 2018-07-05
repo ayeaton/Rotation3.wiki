@@ -133,4 +133,7 @@ Then I cleaned the file up.
 
 Then I [created three bed files](../tree/master/alu_pipeline/add_flanks.bash). One file recorded the location of the Alu, another file recorded the leading chunk of DNA and another file recorded the trailing chunk of DNA. 
 
-Then I use the [alu pipeline.](../tree/master/alu_pipeline/alu_pipe.sh)
+Then I use the [alu pipeline.](../tree/master/alu_pipeline/alu_pipe.sh). 
+
+
+The[first step](../tree/master/alu_pipeline/intersect.sh) of the pipeline i
