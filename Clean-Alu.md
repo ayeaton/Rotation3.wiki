@@ -130,3 +130,5 @@ Then I cleaned the file up.
 ```
  grep -vE "(random|chrU|alt|Un)" alu_flank_startwindowb.bed > alu_flank_startwindowb_clean.bed
 ```
+
+Then I [created three bed files](../tree/master/alu_pipeline/add_flanks.bash). One file recorded the location of the Alu, another file recorded the leading chunk of DNA and another file recorded the trailing chunk of DNA. 
