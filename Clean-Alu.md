@@ -40,3 +40,12 @@ So first, I create a [star index](../tree/master/alu_pipeline/create_index1.sh).
 
 Before I go into the Alu specific portion of the pipeline, let me write about the parameters used in the star alignment. 
 
+These are the parameters I used:
+```
+toolpath/STAR --genomeDir $star_index_path --readFilesIn /ifs/home/ay1392/ROT3/fastq/$fastq --runThreadN 4 --outFilterMultimapScoreRange 1 --outFilterMultimapNmax 10 \
+        --outFilterMismatchNmax 10 --alignIntronMax 500000 --alignMatesGapMax 1000000 --sjdbScore 2 --alignSJDBoverhangMin 1 \
+        --genomeLoad NoSharedMemory --readFilesCommand cat --outFilterMatchNminOverLread 0.66 --outFilterScoreMinOverLread 0.6 \
+        --runRNGseed 777 --outMultimapperOrder Random --outSAMmultNmax 1 
+        --sjdbOverhang 100 --outSAMstrandField intronMotif --outSAMtype None --outSAMmode None  --outFileNamePrefix $outputpath
+
+```
