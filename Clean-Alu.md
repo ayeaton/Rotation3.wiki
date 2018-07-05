@@ -103,5 +103,19 @@ The way I am mapping, I allow reads that map to multiple regions because I figur
 samtools view -b -f 0x2 Aligned.out.bam > Aligned.PEonly.bam
 ```
 
-On to the Alu specific part:
+On to the Alu specific part.
+
+I created a gtf file of Alu positions in hg38 by "grepping" out the Alus I was interested in: AluY, AluYa5, AluYa8, AluSg, ALuSx. It looks like this:
+
+```
+chr1    hg38_rmsk       exon    8388316 8388618 2582.000000     -       .       gene_id "AluY"; transcript_id "AluY"; 
+chr1    hg38_rmsk       exon    41942895        41943205        2451.000000     -       .       gene_id "AluY"; transcript_id "AluY_dup1"; 
+chr1    hg38_rmsk       exon    218103554       218103843       2478.000000     +       .       gene_id "AluY"; transcript_id "AluY_dup2"; 
+chr1    hg38_rmsk       exon    30408564        30408860        2615.000000     -       .       gene_id "AluY"; transcript_id "AluY_dup3"; 
+chr1    hg38_rmsk       exon    204472167       204472462       2530.000000     -       .       gene_id "AluY"; transcript_id "AluY_dup4"; 
+chr1    hg38_rmsk       exon    232783785       232784094       2602.000000     -       .       gene_id "AluY"; transcript_id "AluY_dup5"; 
+chr1    hg38_rmsk       exon    6422432 6422741 2582.000000     +       .       gene_id "AluY"; transcript_id "AluY_dup6"; 
+chr1    hg38_rmsk       exon    10747818        10748117        2543.000000     -       .       gene_id "AluY"; transcript_id "AluY_dup7"; 
+chr1    hg38_rmsk       exon    11665216        11665554        2185.000000     -       .       gene_id "AluY"; transcript_id "AluY_dup8"; 
+```
 
