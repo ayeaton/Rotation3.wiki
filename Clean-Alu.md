@@ -97,6 +97,9 @@ toolpath/STAR --genomeDir $star_index_path \
 
 
 
-The way I am mapping, I allow reads that map to multiple regions because I figured that Alu is very repetitive and some reads will map to other Alu regions as well. I allow for up to 10 mismatches, it was a default parameter, but I figured that it was okay because I wanted reads to map to Alu and would take a hit in the accuracy of the specific Alu loci as a trade off. If I were to do it again, I might reduce this number. 
+The way I am mapping, I allow reads that map to multiple regions because I figured that Alu is very repetitive and some reads will map to other Alu regions as well. I allow for up to 10 mismatches, it was a default parameter, but I figured that it was okay because I wanted reads to map to Alu and would take a hit in the accuracy of the specific Alu loci as a trade off. If I were to do it again, I might reduce this number. I also use the default parameter for outFilterMatchNminOverLread of 0.66 which means that 66% of the total read (sum of mates) maps. So maybe if one read in the pair is shorter than the other, I will get orphans. But I did not pull out the orphans. If I were to do so, I would do it like this:
 
+```
+samtools view -b -f 0x2 Aligned.out.bam > Aligned.PEonly.bam
+```
 
