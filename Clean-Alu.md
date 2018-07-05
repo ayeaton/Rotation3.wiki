@@ -33,4 +33,7 @@ samtools view test.bam | awk '{print length($10)}' | head -1000 | sort -u
 
 They were 75 bp long. It would have been nice if they were longer, but what are you going to do. 
 
-These samples were thankfully both sequences with paired ends. I converted the sorted [bam files to fastq files](../tree/master/alu_pipeline/bamtofastq.sh)
+These samples were thankfully both sequenced with paired end reads. I converted the sorted [bam files to fastq files](../tree/master/alu_pipeline/bamtofastq.sh). 
+
+Then I start aligning using STAR. I align using 2-pass mapping. The first pass is to collect the splice junctions found, maybe there are novel ones. Then the second pass is to map using those found splice junctions. 
+So first, I create a [star index](../tree/master/alu_pipeline/create_index1.sh). Then I [align using that index](../tree/master/alu_pipeline/create_index1.sh) 
