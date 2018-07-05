@@ -103,3 +103,5 @@ The way I am mapping, I allow reads that map to multiple regions because I figur
 samtools view -b -f 0x2 Aligned.out.bam > Aligned.PEonly.bam
 ```
 
+On to the Alu specific part:
+
