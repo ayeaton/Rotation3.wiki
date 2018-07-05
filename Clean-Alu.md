@@ -119,3 +119,14 @@ chr1    hg38_rmsk       exon    10747818        10748117        2543.000000     
 chr1    hg38_rmsk       exon    11665216        11665554        2185.000000     -       .       gene_id "AluY"; transcript_id "AluY_dup8"; 
 ```
 
+I then made it a bed file for easier use. 
+
+```
+gtf2bed < alu.gtf > alu.bed
+```
+
+Then I cleaned the file up. 
+
+```
+ grep -vE "(random|chrU|alt|Un)" alu_flank_startwindowb.bed > alu_flank_startwindowb_clean.bed
+```
