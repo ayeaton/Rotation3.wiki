@@ -184,4 +184,16 @@ Great. Now I move to R to [filter](../tree/master/alu_pipeline/filter_output.R) 
 
 Then I merge all of these files. I create a text file containing the list of these file names again, and then run this [R script](../tree/master/alu_pipeline/filter_output.R)
 
+Now I have a file with the read counts from Alu. 
+
+In R: I read in the file, force NA to zero, fix the column names, and remove any extra columns. Only keep Alu that are found in more than one sample.  Read in the merged HTSeq file, force NA to zero, fix the gene names to be compatible with the dictionary, change the gene names to understandable gene IDs, remove dupelicates, and fix column names so that they can be merged with the Alu values. 
+
+Combine the HTSeq and Alu values, get the total library counts from this and normalize using EdgeR's calcnormfactors method. Now the counts should be normalized to the libraries. 
+
+Read in LINE1 data from Xuya, visualize, look at correlations and surival. 
+
+Here's what I get: 
+
+![](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/Breast_alu__greaterthan1.png)
+
 
