@@ -131,7 +131,7 @@ Then I cleaned the file up.
  grep -vE "(random|chrU|alt|Un)" alu_flank_startwindowb.bed > alu_flank_startwindowb_clean.bed
 ```
 
-Then I [created three bed files](../tree/master/alu_pipeline/add_flanks.bash). One file recorded the location of the Alu, another file recorded the leading chunk of DNA and another file recorded the trailing chunk of DNA. 
+Then I [created three bed files](../tree/master/alu_pipeline/add_flanks.bash). One file recorded the location of the Alu, another file recorded the leading chunk of DNA and another file recorded the trailing chunk of DNA. The length of the leading and trailing flanks can be changed here. I made it 350. 
 
 Then I use the [alu pipeline.](../tree/master/alu_pipeline/alu_pipe.sh). 
 
@@ -161,5 +161,11 @@ chr1    91523   91563   1       chr1    91213   91563   AluY    2317.000000     
 
 There are two alu in the data above. One at chr1 and starts at position 39924. There is only one measurement for that alu. The other one is at chr1 and starts at position 91213. This Alu locus has many read counts associated with it. This has to do with the way I intersected the bed file and the bedgraph file. Basically every time the read count changes over the length of the Alu, it is a new input/line. 
 
-Anyways, for now, I am only concerned with the average across the segment. So I do [this](../tree/master/alu_pipeline/collapse_dupes.bash); I for each segment, I check that the length is greater than 300, and take the average. 
+Anyways, for now, I am only concerned with the average across the segment. So I do [this](../tree/master/alu_pipeline/collapse_dupes.bash);for each segment, I check that the length is greater than 300 (for the actual alu segment, not the leading or trailing sequences), and take the average of the reads. 
+
+Then I [sort](../tree/master/alu_pipeline/sort.bash) the files so I can [paste](../tree/master/alu_pipeline/sort.bash) the files from the leading, center alu, and trailing sequences into one. 
+
+The I sort these final files at the [end](../tree/master/alu_pipeline/alu_pipe.sh)
+
+
 
