@@ -142,7 +142,7 @@ The [next step](../tree/master/alu_pipeline/concat.bash) is to concatenate the c
 
 At this point, the data looks like this:
 ```
-chr    start    end    count    pos_alu    start_alu    end_alu    alu_name     score    strand    source    source    dot    names            unique_ID
+chr    start    end    count    pos_alu    start_alu    end_alu    alu_name     score    strand    source    source    dot    names                                unique_ID
 chr1    39924   40274   1       chr1    39924   40274   AluSx   2292.000000     +       hg38_rmsk       exon    .       gene_id "AluSx"; transcript_id "AluSx_dup21";    chr1-39924
 chr1    91213   91284   1       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
 chr1    91284   91334   2       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
