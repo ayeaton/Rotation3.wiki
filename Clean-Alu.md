@@ -36,7 +36,14 @@ They were 75 bp long. It would have been nice if they were longer, but what are 
 These samples were thankfully both sequenced with paired end reads. I converted the sorted [bam files to fastq files](../tree/master/alu_pipeline/bamtofastq.sh). 
 
 Then I start aligning using STAR. I align using 2-pass mapping. The first pass is to collect the splice junctions found, maybe there are novel ones. Then the second pass is to map using those found splice junctions. 
-So first, I create a [star index](../tree/master/alu_pipeline/create_index1.sh). Then I [align using that index](../tree/master/alu_pipeline/create_index1.sh). For every sample, there is a file with the splice junctions found. I concatenate all of these files into one, and use it in the [creation of the next index](../tree/master/alu_pipeline/create_index2.sh). Then, I [align using this index](../tree/master/alu_pipeline/align2.sh). The outputs are aligned bam files for each sample. Then I quantify genes using [HTSeq](../tree/master/alu_pipeline/HTSeq_run.sh)
+So first, I create a [star index](../tree/master/alu_pipeline/create_index1.sh). Then I [align using that index](../tree/master/alu_pipeline/create_index1.sh). For every sample, there is a file with the splice junctions found. I concatenate all of these files into one, and use it in the [creation of the next index](../tree/master/alu_pipeline/create_index2.sh). Then, I [align using this index](../tree/master/alu_pipeline/align2.sh). The outputs are aligned bam files for each sample. Then I quantify genes using [HTSeq](../tree/master/alu_pipeline/HTSeq_run.sh). I create a text file containing the file names of the HTSeq outputs. 
+
+```
+ls *HTSEQ.out > files_HTSEQ.txt
+```
+
+and run this [R script](../tree/master/alu_pipeline/merge_HTSeq.R) to merge all of them together. 
+
 
 Before I go into the Alu specific portion of the pipeline, let me write about the parameters used in the star alignment. 
 
@@ -167,5 +174,14 @@ Then I [sort](../tree/master/alu_pipeline/sort.bash) the files so I can [paste](
 
 The I sort these final files at the [end](../tree/master/alu_pipeline/alu_pipe.sh)
 
+I run all of the code up to this point on all of the samples I have. Then I create a text file containing the files names of the final outputs. 
+
+```
+ls *paste_sort.bed > sorted_files.txt
+```
+
+Great. Now I move to R to [filter](../tree/master/alu_pipeline/filter_output.R) out the Alu that doesn't match a certain criteria. These number are arbitrary. I don't know how to test a good cutoff. For now, the cutoffs are greater than 20 reads, and greater than 15 fold change between the average read within the Alu segment and the average reads in the flanking segments. 
+
+Then I merge all of these files. I create a text file containing the list of these file names again, and then run this [R script](../tree/master/alu_pipeline/filter_output.R)
 
 
