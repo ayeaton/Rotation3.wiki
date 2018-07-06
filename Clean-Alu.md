@@ -194,6 +194,8 @@ Read in LINE1 data from Xuya, visualize, look at correlations and surival.
 
 Here's what I get: 
 
+![normals versus tumor](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/paired_normal_sep.png)
+
 ![](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/Breast_alu__greaterthan1.png)
 
 
