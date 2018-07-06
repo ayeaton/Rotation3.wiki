@@ -159,6 +159,7 @@ chr1    91473   91523   2       chr1    91213   91563   AluY    2317.000000     
 chr1    91523   91563   1       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
 ```
 
+There are two alu in the data above. One at chr1 and starts at position 39924. There is only one measurement for that alu. The other one is at chr1 and starts at position 91213. This Alu locus has many read counts associated with it. This has to do with the way I intersected the bed file and the bedgraph file. Basically every time the read count changes over the length of the Alu, it is a new input/line. 
 
-[Then](../tree/master/alu_pipeline/collapse_dupes.bash) 
+Anyways, for now, I am only concerned with the average across the segment. So I do [this](../tree/master/alu_pipeline/collapse_dupes.bash); I for each segment, I check that the length is greater than 300, and take the average. 
 
