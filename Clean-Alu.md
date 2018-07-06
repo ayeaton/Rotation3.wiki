@@ -136,4 +136,28 @@ Then I [created three bed files](../tree/master/alu_pipeline/add_flanks.bash). O
 Then I use the [alu pipeline.](../tree/master/alu_pipeline/alu_pipe.sh). 
 
 
-The [first step](../tree/master/alu_pipeline/intersect.sh) of the pipeline is to create a bedgraph from the bam file, then to get the number of reads that are found within the Alu segment, the leading segment and the trailing segment. 
+The [first step](../tree/master/alu_pipeline/intersect.bash) of the pipeline is to create a bedgraph from the bam file, then to get the number of reads that are found within the Alu segment, the leading segment and the trailing segment. 
+
+The [next step](../tree/master/alu_pipeline/concat.bash) is to concatenate the chr and position as a unique identifier. This makes is easier to compare across samples. 
+
+At this point, the data looks like this:
+```
+chr1    39924   40274   1       chr1    39924   40274   AluSx   2292.000000     +       hg38_rmsk       exon    .       gene_id "AluSx"; transcript_id "AluSx_dup21";    chr1-39924
+chr1    91213   91284   1       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91284   91334   2       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91334   91361   1       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91361   91374   3       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91374   91384   4       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91384   91405   5       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91405   91411   6       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91411   91424   4       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91424   91434   3       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91434   91455   2       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91455   91473   1       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91473   91523   2       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+chr1    91523   91563   1       chr1    91213   91563   AluY    2317.000000     +       hg38_rmsk       exon    .       gene_id "AluY"; transcript_id "AluY_dup24";      chr1-91213
+```
+
+
+[Then](../tree/master/alu_pipeline/collapse_dupes.bash) 
+
