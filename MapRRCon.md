@@ -4,7 +4,7 @@ Using the MapRRCon that Xuya and Suni created.
 First I downloaded the scripts from the mapRRCon website. 
 
 
-```
+``
 The MapRRCon analysis pipeline comprises six major steps: (i) optional: preparation of the sequencing reads; (ii) sequence alignment to the reference genome; (iii) read extraction based on annotated L1 genomic locations; (iv) sequence alignment to the L1Hs consensus sequence; (v) two-step normalization and quality control; and (vi) peak calling. To process ENCODE ChIP-seq datasets, we downloaded ENCODE ChIP-seq data from the ENCODE website (https://www.encodeproject.org) using the following search filters: Assay = ChIP-seq; Project = ENCODE; Organism = Homo sapiens; Available data = fastq/bam. For any experiment, if unfiltered BAM files (aligned reads) were available, we used them directly in step 3; otherwise, we used FASTQ files (raw reads) and started from step 1. We matched ChIP and Input datasets based on experiment accession numbers and removed ChIP data that did not have associated Input data. After mapping the extracted reads to L1HS, we excluded datasets that had no L1 reads and also removed locations that had coverages less than 10 for each generated profile.
 
 i) Low-quality base pairs and adaptor sequences of single-end or paired-end reads are trimmed using Trimmomatic (77). This step is optional in the pipeline, as quality controls are also performed in steps 3 and 5.
@@ -19,4 +19,4 @@ v) Two-step normalization is performed using an in-house–developed R script. T
 
 vi) ChIP-seq peaks within the L1 consensus sequence are called using an in-house–developed signal-processing algorithm (provided as a Python script), and a true peak is defined as present in the normalized data. The signal background was estimated by calculating the rmsd of the signal in a sliding window (width = ±80 bp) across L1Hs, and the rmsd of the background was estimated from the distribution of rmsds by finding the rmsd where the distribution dips to 20% of its maximum (i.e., disregarding large rmsd values that correspond to peaks for the background estimation). To find peaks, the signal is smoothed using a smoothing filter (Hanning filter with width = ±80 bp) and differentiated to find local maxima, i.e., where the derivative of the smoothed signal is zero and the second derivative is negative. The peaks are filtered using two thresholds on the original unsmoothed signal: signal minus background intensity larger than 1 and an rmsd ratio between signal and background larger than 1.3. The algorithm is insensitive to the choice of width of smoothing filter and the width of window for rmsd calculations within a range of 40–120 bp. Information about the peaks, including peak location, height above background, width (defined as where the signal drops to 25% of its maximum), and signal-to-noise ratio, is extracted from the original signal ratio.
 
-````
+``
