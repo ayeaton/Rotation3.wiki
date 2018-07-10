@@ -1,9 +1,6 @@
 Using the MapRRCon that Xuya and Suni created.
 
-
-First I downloaded the scripts from the mapRRCon website. 
-
-
+From their paper _Transcription factor profiling reveals molecular choreography and key regulators of human retrotransposon expression_ [Here](http://www.pnas.org/content/early/2018/05/24/1722565115)
 
 _The MapRRCon analysis pipeline comprises six major steps: (i) optional: preparation of the sequencing reads; (ii) sequence alignment to the reference genome; (iii) read extraction based on annotated L1 genomic locations; (iv) sequence alignment to the L1Hs consensus sequence; (v) two-step normalization and quality control; and (vi) peak calling. To process ENCODE ChIP-seq datasets, we downloaded ENCODE ChIP-seq data from the ENCODE website (https://www.encodeproject.org) using the following search filters: Assay = ChIP-seq; Project = ENCODE; Organism = Homo sapiens; Available data = fastq/bam. For any experiment, if unfiltered BAM files (aligned reads) were available, we used them directly in step 3; otherwise, we used FASTQ files (raw reads) and started from step 1. We matched ChIP and Input datasets based on experiment accession numbers and removed ChIP data that did not have associated Input data. After mapping the extracted reads to L1HS, we excluded datasets that had no L1 reads and also removed locations that had coverages less than 10 for each generated profile._
 
