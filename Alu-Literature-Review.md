@@ -76,4 +76,6 @@ Target Primed Reverse Transcription: ORF2 reverse transcribes the RNA to DNA
 
 7SL RNA forms the scaffold of the signal recognition particle (SRP)
 
-### Growth signals employ CGGBP1 to suppress transcription of Alu-SINEs.
+### Growth signals employ CGGBP1 to suppress transcription of Alu-SINEs.Prasoon AgarwalStefan EnrothStefan EnrothMartin TeichmannMartin TeichmannShow all 7 authorsUmashankar SinghUmashankar Singh 
+
+-- information about Alu primers
