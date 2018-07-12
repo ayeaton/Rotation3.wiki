@@ -381,8 +381,4 @@ Then sort by entry 22
 ```
 sort -k22 X > Y
 ```
-
-
-## 10. for Alus that have more than some cutoff aligned, go to sitepro step in the cistrome pipeline on galaxy and determine if it should be kept or not. 
-
-## 11. The output is the quantification of all annotated genes, and Alu that pass both thresholds
+# Filters to differentiate between 7SL RNA and Alu. Uniquely mapped reads and longer reads. 
