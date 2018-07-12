@@ -52,8 +52,8 @@ These are the parameters I used:
 toolpath/STAR --genomeDir $star_index_path \
 --readFilesIn /ifs/home/ay1392/ROT3/fastq/$fastq \
 --runThreadN 4 --outFilterMultimapScoreRange 1 \
---outFilterMultimapNmax 10 \
---outFilterMismatchNmax 10 \
+--outFilterMultimapNmax 1 or 10\
+--outFilterMismatchNmax 1 0r 3\
 --alignIntronMax 500000 \
 --alignMatesGapMax 1000000 \
 --sjdbScore 2 \
