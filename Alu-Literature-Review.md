@@ -79,3 +79,6 @@ Target Primed Reverse Transcription: ORF2 reverse transcribes the RNA to DNA
 ### Growth signals employ CGGBP1 to suppress transcription of Alu-SINEs.Prasoon AgarwalStefan EnrothStefan EnrothMartin TeichmannMartin TeichmannShow all 7 authorsUmashankar SinghUmashankar Singh 
 
 -- information about Alu primers
+these people looked at chipseq data fro CGGMP1 at Alu sites/. 
+
+To make sure that Alu elements are not confounded with 7SL genes, they only used 100% uniquely mapped reads and reads that were longer than 35 bp. 
