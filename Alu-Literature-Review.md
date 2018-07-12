@@ -62,23 +62,9 @@ Where I got the data about AluYa5
 Batzer MA, Deininger PLAlu repeats and human genomic diversity. Nat Rev Genet 3: 370-380
 
 
-where I got AluYa5 and yb8. The Sequence of AluY is one One/Two Cs off from mine that I got from above. Basically an change from G to C was annotated as occuring 3/4 base pairs away from the G to C change in the sequence above. Im using the sequence above. 
+where I got AluYa5 and yb8. The Sequence of AluY is one One/Two Cs off from mine that I got from above. Basically an change from G to C was annotated as occuring 3/4 base pairs away from the G to C change in the sequence above. Im using thesequence above. 
 
-### Roy-Engel, Astrid M. “LINEs, SINEs and Other Retroelements: Do Birds of a Feather Flock Together?” Frontiers in bioscience (Landmark edition) 17 (2012): 1345–1361. Print.
+###Roy-Engel, Astrid M. “LINEs, SINEs and Other Retroelements: Do Birds of a Feather Flock Together?” Frontiers in bioscience (Landmark edition) 17 (2012): 1345–1361. Print.
 
-Alu sequence does not contain the terminator for Pol III, so transcription can run past Alu. Because of this, Alu elements can vary in length from 300 to 600 bp. 
-Alu shares sequence homology to 7SL RNA. 7 SL RNA is highly expressed. 
-Alu transcripts have a unique 3' sequence characteristic of each element. 
 
-Target Primed Reverse Transcription: ORF2 reverse transcribes the RNA to DNA
 
-### Retrotransposition and Crystal Structure of an Alu RNP in the Ribosome-Stalling Conformation. ValentinaAhl1HeikoKeller12SteffenSchmidt1OliverWeichenrieder
-
-7SL RNA forms the scaffold of the signal recognition particle (SRP)
-
-### Growth signals employ CGGBP1 to suppress transcription of Alu-SINEs.Prasoon AgarwalStefan EnrothStefan EnrothMartin TeichmannMartin TeichmannShow all 7 authorsUmashankar SinghUmashankar Singh 
-
--- information about Alu primers
-these people looked at chipseq data fro CGGMP1 at Alu sites/. 
-
-To make sure that Alu elements are not confounded with 7SL genes, they only used 100% uniquely mapped reads and reads that were longer than 35 bp. 
