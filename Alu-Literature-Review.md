@@ -64,7 +64,7 @@ Batzer MA, Deininger PLAlu repeats and human genomic diversity. Nat Rev Genet 3:
 
 where I got AluYa5 and yb8. The Sequence of AluY is one One/Two Cs off from mine that I got from above. Basically an change from G to C was annotated as occuring 3/4 base pairs away from the G to C change in the sequence above. Im using the sequence above. 
 
-###Roy-Engel, Astrid M. “LINEs, SINEs and Other Retroelements: Do Birds of a Feather Flock Together?” Frontiers in bioscience (Landmark edition) 17 (2012): 1345–1361. Print.
+### Roy-Engel, Astrid M. “LINEs, SINEs and Other Retroelements: Do Birds of a Feather Flock Together?” Frontiers in bioscience (Landmark edition) 17 (2012): 1345–1361. Print.
 
 Alu sequence does not contain the terminator for Pol III, so transcription can run past Alu. Because of this, Alu elements can vary in length from 300 to 600 bp. 
 Alu shares sequence homology to 7SL RNA. 7 SL RNA is highly expressed. 
@@ -72,7 +72,8 @@ Alu transcripts have a unique 3' sequence characteristic of each element.
 
 Target Primed Reverse Transcription: ORF2 reverse transcribes the RNA to DNA
 
-###Retrotransposition and Crystal Structure of an Alu RNP in the Ribosome-Stalling Conformation. ValentinaAhl1HeikoKeller12SteffenSchmidt1OliverWeichenrieder
+### Retrotransposition and Crystal Structure of an Alu RNP in the Ribosome-Stalling Conformation. ValentinaAhl1HeikoKeller12SteffenSchmidt1OliverWeichenrieder
 
 7SL RNA forms the scaffold of the signal recognition particle (SRP)
 
+### Growth signals employ CGGBP1 to suppress transcription of Alu-SINEs.
