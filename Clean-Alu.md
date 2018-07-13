@@ -31,9 +31,9 @@ samtools view test.bam | awk '{print length($10)}' | head -1000 | sort -u
 
 ```
 
-They were 75 bp long. It would have been nice if they were longer, but what are you going to do. 
+They were 75 bp long for the colorectal data. They were 50 paired Breast dagta. It would have been nice if they were longer, but what are you going to do. 
 
-These samples were thankfully both sequenced with paired end reads. I converted the sorted [bam files to fastq files](../tree/master/alu_pipeline/bamtofastq.sh). 
+These samples were thankfully both sequenced with paired end reads (not for colorectal). I converted the sorted [bam files to fastq files](../tree/master/alu_pipeline/bamtofastq.sh). 
 
 Then I start aligning using STAR. I align using 2-pass mapping. The first pass is to collect the splice junctions found, maybe there are novel ones. Then the second pass is to map using those found splice junctions. 
 So first, I create a [star index](../tree/master/alu_pipeline/create_index1.sh). Then I [align using that index](../tree/master/alu_pipeline/create_index1.sh). For every sample, there is a file with the splice junctions found. I concatenate all of these files into one, and use it in the [creation of the next index](../tree/master/alu_pipeline/create_index2.sh). Then, I [align using this index](../tree/master/alu_pipeline/align2.sh). The outputs are aligned bam files for each sample. Then I quantify genes using [HTSeq](../tree/master/alu_pipeline/HTSeq_run.sh). I create a text file containing the file names of the HTSeq outputs. 
@@ -103,12 +103,11 @@ toolpath/STAR --genomeDir $star_index_path \
 --outSAMmultNmax default: -1 int: max number of multiple alignments for a read that will be output to the SAM/BAM files.
 
 
+The way I am mapping, I allow reads that map to multiple regions because I figured that Alu is very repetitive and some reads will map to other Alu regions as well. I allow for up to 10 mismatches, it was a default parameter, but I figured that it was okay because I wanted reads to map to Alu and would take a hit in the accuracy of the specific Alu loci as a trade off.If I were to do it again, I might reduce this number. However, I am only recording the primary alignment so it doesn't really matter, it does mean that I am getting reads that are not unique, but are the best fit where they lie.  
 
-The way I am mapping, I allow reads that map to multiple regions because I figured that Alu is very repetitive and some reads will map to other Alu regions as well. I allow for up to 10 mismatches, it was a default parameter, but I figured that it was okay because I wanted reads to map to Alu and would take a hit in the accuracy of the specific Alu loci as a trade off.
+My most recent run was just of the uniquely mapped reads. Then, I filtered the bam file for reads that were longer than 35 base pairs. I used 35 base pairs because that is the good number of base pairs to differentiate 7SL rna from Alu rna. I did allow for a certain number of mismatches (1) but the 35 still holds.
 
-My most recent run was just of the uniquely mapped reads. Then, I filtered the bam file for reads that were longer than 35 base pairs. I used 35 base pairs because that is the good number of base pairs to differentiate 7SL rna from Alu rna. I did allow for a certain number of mismatches (1 i think ) but the 35 still holds.
-
- If I were to do it again, I might reduce this number. However, I am only recording the primary alignment so it doesn't really matter, it does mean that I am getting reads that are not unique, but are the best fit where they lie.  I also use the default parameter for outFilterMatchNminOverLread of 0.66 which means that 66% of the total read (sum of mates) maps. So maybe if one read in the pair is shorter than the other, I will get orphans. But I did not pull out the orphans. 
+I also use the default parameter for outFilterMatchNminOverLread of 0.66 which means that 66% of the total read (sum of mates) maps. So maybe if one read in the pair is shorter than the other, I will get orphans. But I did not pull out the orphans. 
 If I were to do so, I would do it like this:
 
 ```
@@ -198,9 +197,5 @@ Combine the HTSeq and Alu values, get the total library counts from this and nor
 Read in LINE1 data from Xuya, visualize, look at correlations and surival. 
 
 Here's what I get: 
-
-![normals versus tumor](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/paired_normal_sep.png)
-
-![](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/Breast_alu__greaterthan1.png)
 
 
