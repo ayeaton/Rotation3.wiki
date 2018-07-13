@@ -106,7 +106,7 @@ toolpath/STAR --genomeDir $star_index_path \
 
 The way I am mapping, I allow reads that map to multiple regions because I figured that Alu is very repetitive and some reads will map to other Alu regions as well. I allow for up to 10 mismatches, it was a default parameter, but I figured that it was okay because I wanted reads to map to Alu and would take a hit in the accuracy of the specific Alu loci as a trade off.
 
-My most recent run was just of the uniquely mapped reads. Then, I filtered the bam file for reads that were longer than 35 base pairs. I used 35 base pairs because that is the minimum number of base pairs to differentiate 7SL rna from Alu rna. I did allow for a certain number of mismatches (1 i think ) but the 35 still holds.
+My most recent run was just of the uniquely mapped reads. Then, I filtered the bam file for reads that were longer than 35 base pairs. I used 35 base pairs because that is the good number of base pairs to differentiate 7SL rna from Alu rna. I did allow for a certain number of mismatches (1 i think ) but the 35 still holds.
 
  If I were to do it again, I might reduce this number. However, I am only recording the primary alignment so it doesn't really matter, it does mean that I am getting reads that are not unique, but are the best fit where they lie.  I also use the default parameter for outFilterMatchNminOverLread of 0.66 which means that 66% of the total read (sum of mates) maps. So maybe if one read in the pair is shorter than the other, I will get orphans. But I did not pull out the orphans. 
 If I were to do so, I would do it like this:
