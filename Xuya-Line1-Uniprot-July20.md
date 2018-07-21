@@ -4,4 +4,8 @@ Xuya grepped the words "retrotransposon" from the uniprot database and then gave
 
 ```
 blastp -query LINE1_ORF_FINAL_DB_112617.fasta -subject uniprot_human.fa -outfmt 6 -out LINE1vuniprot_1.txt
+
+blastp -db uniprot_human.fa -query LINE1_ORF_FINAL_DB_112617.fasta -outfmt "7 qacc sacc evalue 
+nident" -out LINE1vuniprot_2.txt
+
 ```
