@@ -7,6 +7,5 @@ I created a database from the uniprot_human.fa file. I used blastp to find prote
 ```
 blastp -db uniprot_human.fa -query LINE1_ORF_FINAL_DB_112617.fasta -outfmt "6 qacc sacc pident nident evalue" -out LINE1vuniprot_5.txt
 ```
-![percent_ident_init](https://github.com/ayeaton/Rotation3/tree/master/wiki_images/hist_percent_ident_init.png)
+![percent_ident_init](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_init.png)
 
-[[https://github.com/ayeaton/Rotation3/wiki_images/hist_percent_ident_init.png|alt=percent_ident_init]]
