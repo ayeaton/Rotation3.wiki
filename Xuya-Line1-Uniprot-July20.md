@@ -48,3 +48,9 @@ awk '/^>/ {printf("\n%s\n",$0);next; } { printf("%s",$0);} END {printf("\n");}' 
 </bioml>
 
 ```
+
+## 3. make PGX index
+```
+python ../code/misc/pgx_index.py /ifs/data/proteomics/projects/Anna/pipeline_current/database
+
+```
