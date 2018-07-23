@@ -18,5 +18,4 @@ The resulting set of proteins have less than 45 identical matches are less than 
 ![percent_ident_fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_fin.png)
 ![num_ident-fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_num_ident_fin.png)
 
-
-I started with 12371 proteins in the database and ended with 10284. 
+I removed 148 unique proteins. 
