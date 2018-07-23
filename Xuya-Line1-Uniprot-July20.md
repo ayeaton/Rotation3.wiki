@@ -5,7 +5,7 @@ Xuya grepped the words "retrotransposon" from the uniprot database and then gave
 I created a database from the uniprot_human.fa file. I used blastp to find proteins with high homology to LINE1. 
 
 ```
-blastp -db uniprot_human.fa -query LINE1_ORF_FINAL_DB_112617.fasta -outfmt "6 qacc sacc pident nident evalue" -out LINE1vuniprot_5.txt
+blastp -db uniprot_human.fa -query LINE1_ORF_FINAL_DB_112617.fasta -outfmt "6 qacc sacc pident nident qcovs evalue" -out LINE1vuniprot_7.txt
 ```
 ![percent_ident_init](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_init.png)
 
