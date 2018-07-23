@@ -9,3 +9,11 @@ blastp -db uniprot_human.fa -query LINE1_ORF_FINAL_DB_112617.fasta -outfmt "6 qa
 ```
 ![percent_ident_init](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_init.png)
 
+![num_ident_init](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/Hist_num_ident_init.png)
+
+It looks like a good cutoff might be around 45 for both percent and number identity.
+
+The resulting set of proteins have less than 45 identical matches are less than 45% identical. I had thought about just using a cutoff for percent identity, but for larger proteins a lower percent can still result in large numbers of identical matches. 
+
+![percent_ident_fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_fin.png)
+![num_ident-fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_num_ident_fin.png)
