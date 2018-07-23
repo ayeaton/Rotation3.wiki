@@ -9,4 +9,4 @@ blastp -db uniprot_human.fa -query LINE1_ORF_FINAL_DB_112617.fasta -outfmt "6 qa
 ```
 ![percent_ident_init](https://github.com/ayeaton/Rotation3/tree/master/wiki_images/hist_percent_ident_init.png)
 
-[[https://github.com/ayeaton/Rotation3/tree/master/wiki_images/hist_percent_ident_init.png|alt=percent_ident_init]]
+[[https://github.com/ayeaton/Rotation3/wiki_images/hist_percent_ident_init.png|alt=percent_ident_init]]
