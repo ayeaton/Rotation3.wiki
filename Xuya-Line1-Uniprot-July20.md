@@ -19,3 +19,32 @@ The resulting set of proteins have less than 45 identical matches are less than 
 ![num_ident-fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_num_ident_fin.png)
 
 I removed 148 unique proteins. 
+
+#Proteomics Pipeline
+
+## 1.  Create a proteome.fasta file
+
+Concat the fasta files together
+```
+cat $pipeline_path/database/filtered_uniprot_human.fa  $pipeline_path/database/crap/proteome.fasta > $pipeline_path/database/proteome_cat.fasta
+```
+
+#make each entry one line
+```
+awk '/^>/ {printf("\n%s\n",$0);next; } { printf("%s",$0);} END {printf("\n");}' <$pipeline_path/database/proteome_cat.fasta>$pipeline_path/database/proteome.fasta
+```
+
+## 2. Create taxonomy file
+
+```
+<?xml version="1.0"?>
+<bioml label="x! taxon-to-file matching list">
+        <taxon label="filtered_uniprot">
+                <file format="peptide" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/filtered_uniprot_human.fa" />
+                <file format="peptide" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/crap/proteome.fasta" />
+                <file format="mod" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/crap/crap_mod.xml" />
+                <file format="saps" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/crap/crap_saps.xml" />
+        </taxon>
+</bioml>
+
+```
