@@ -20,7 +20,7 @@ The resulting set of proteins have less than 45 identical matches are less than 
 
 I removed 148 unique proteins. 
 
-#Proteomics Pipeline
+# Proteomics Pipeline
 
 ## 1.  Create a proteome.fasta file
 
