@@ -42,7 +42,7 @@ awk '/^>/ {printf("\n%s\n",$0);next; } { printf("%s",$0);} END {printf("\n");}' 
 <?xml version="1.0"?>
 <bioml label="x! taxon-to-file matching list">
         <taxon label="filtered_uniprot">
-                <file format="peptide" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/filtered_uniprot_human.fa" />
+                <file format="peptide" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/filtered_uniprot_human2.fa" />
                 <file format="peptide" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/crap/proteome.fasta" />
                 <file format="mod" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/crap/crap_mod.xml" />
                 <file format="saps" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/crap/crap_saps.xml" />
