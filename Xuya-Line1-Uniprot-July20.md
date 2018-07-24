@@ -21,7 +21,6 @@ The resulting set of proteins have less than 45 identical matches are less than 
 ![num_ident-fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_num_ident_fin.png)
 ![query coverage fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_query_coverage_fin.png)
 
-I removed 148 unique proteins. 
 
 # Proteomics Pipeline
 
