@@ -2,7 +2,13 @@ Xuya's LINE1 on uniprot database
 
 Xuya grepped the words "retrotransposon" from the uniprot database and then gave the results to me. 
 
-I created a database from the uniprot_human.fa file. I used blastp to find proteins with high homology to LINE1. 
+I created a database from the uniprot_human.fa file. 
+```
+makeblastdb -in filtered_uniprot_human2.fa -parse_seqids -dbtype prot
+```
+
+I used blastp to find proteins with high homology to LINE1. 
+
 
 ```
 blastp -db uniprot_human.fa -query LINE1_ORF_FINAL_DB_112617.fasta -outfmt "6 qacc sacc pident nident qcovs evalue" -out LINE1vuniprot_7.txt
