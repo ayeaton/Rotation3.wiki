@@ -7,10 +7,12 @@ I created a database from the uniprot_human.fa file. I used blastp to find prote
 ```
 blastp -db uniprot_human.fa -query LINE1_ORF_FINAL_DB_112617.fasta -outfmt "6 qacc sacc pident nident qcovs evalue" -out LINE1vuniprot_7.txt
 ```
-The columns returned by blast are the query info (LINE1 protein), the subject info(protein hit), percent identical, number identical, and query coverage. 
+The columns returned by blast are the query info (LINE1 protein), the subject info(protein hit), percent identical, number identical, and query coverage and evalue. 
 
 The output looks like this:
 ```
+LINE1                                                                                   Prot_hit  pident nident
+  qcovs  eval
 ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     Q7L4P6  28.431  29      30      0.14
 ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     Q14746  29.703  30      27      0.26
 ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     Q8NF91  23.370  43      53      0.29
