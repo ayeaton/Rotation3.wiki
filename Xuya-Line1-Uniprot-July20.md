@@ -7,6 +7,20 @@ I created a database from the uniprot_human.fa file. I used blastp to find prote
 ```
 blastp -db uniprot_human.fa -query LINE1_ORF_FINAL_DB_112617.fasta -outfmt "6 qacc sacc pident nident qcovs evalue" -out LINE1vuniprot_7.txt
 ```
+The columns returned by blast are the query info (LINE1 protein), the subject info(protein hit), percent identical, number identical, and query coverage. 
+
+The output looks like this:
+```
+ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     Q7L4P6  28.431  29      30      0.14
+ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     Q14746  29.703  30      27      0.26
+ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     Q8NF91  23.370  43      53      0.29
+ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     A4D0S4  23.846  31      55      0.47
+ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     A4D0S4  21.154  22      55      3.0
+ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     Q96B77  43.750  14      9       0.65
+ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     Q658T7  23.077  18      21      1.2
+ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     P11277  27.536  19      20      1.3
+```
+
 ![percent_ident_init](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_init.png)
 
 ![num_ident_init](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/Hist_num_ident_init.png)
