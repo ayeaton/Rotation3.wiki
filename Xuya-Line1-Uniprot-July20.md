@@ -2,6 +2,8 @@ Xuya's LINE1 on uniprot database
 
 Xuya grepped the words "retrotransposon" from the uniprot database and then gave the results to me. 
 
+My code is [here ](https://github.com/ayeaton/Rotation3/blob/master/proteomics/blast_Xuya)
+
 I created a database from the uniprot_human.fa file. 
 ```
 makeblastdb -in uniprot_human.fa -parse_seqids -dbtype prot
