@@ -58,6 +58,13 @@ ORF0_486	O00425	26.19	11	59	3.2
 ORF0_514	O00425	26.19	11	59	6.6
 ORF0_244	O00602	52.381	11	30	8.7
 ```
+A protein was flagged for removal if one of the the hits didn't pass the above mentioned threshold. 
+
+The resulting distributions look like this:
+
+![query fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_query_coverage_fin.png)
+![num fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_num_ident_fin.png)
+![percent fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_fin.png)
 
 # Proteomics Pipeline
 
