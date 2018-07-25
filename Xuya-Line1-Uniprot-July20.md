@@ -66,6 +66,12 @@ The resulting distributions look like this:
 ![num fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_num_ident_fin.png)
 ![percent fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_fin.png)
 
+I removed the proteins that didn't pass the threshold from the uniprot_human.fa , and wrote a new fasta file, filtered_uniprot_human2.fa. 
+
+Then, to double check, I created a new database for filtered_uniprot_human2.fa, and blasted the LINE1 database against it. Here is what the distribution of data looks like:
+
+
+
 # Proteomics Pipeline
 
 ## 1.  Create a proteome.fasta file
