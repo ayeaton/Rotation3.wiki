@@ -30,7 +30,7 @@ There are repeated subject proteins(hits) as expected.
 
 It looks like a good cutoff might be around 45 for both percent and number identity, and 65 for query coverage. 
 
-The resulting set of proteins have less than 45 identical matches, are less than 45% identical, and have less than 65% query coverage. I removed 148 unique proteins. 
+The resulting set of proteins have less than 45 identical matches, are less than 45% identical, and have less than 65% query coverage. I removed 148 unique proteins of the 933 proteins in the blast result. 
 
 # Proteomics Pipeline
 
