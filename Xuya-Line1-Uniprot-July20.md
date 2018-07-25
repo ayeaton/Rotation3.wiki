@@ -84,7 +84,7 @@ The outlier is for coverage plot P26378. The evalue is 9.9.
 
 Concat the fasta files together
 ```
-cat $pipeline_path/database/filtered_uniprot_human2.fa  $pipeline_path/database/crap/proteome.fasta > $pipeline_path/database/proteome_cat.fasta
+cat filtered_uniprot_human2.fa LINE1_ORF_FINAL_DB_112617.fasta crap/proteome.fasta > proteome_cat.fasta
 ```
 
 #make each entry one line
@@ -99,6 +99,7 @@ awk '/^>/ {printf("\n%s\n",$0);next; } { printf("%s",$0);} END {printf("\n");}' 
 <bioml label="x! taxon-to-file matching list">
         <taxon label="filtered_uniprot">
                 <file format="peptide" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/filtered_uniprot_human2.fa" />
+                <file format="peptide" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/LINE1" />
                 <file format="peptide" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/crap/proteome.fasta" />
                 <file format="mod" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/crap/crap_mod.xml" />
                 <file format="saps" URL="/ifs/data/proteomics/projects/Anna/pipeline_current/database/crap/crap_saps.xml" />
