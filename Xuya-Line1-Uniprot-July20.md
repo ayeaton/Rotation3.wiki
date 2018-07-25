@@ -70,7 +70,11 @@ I removed the proteins that didn't pass the threshold from the uniprot_human.fa 
 
 Then, to double check, I created a new database for filtered_uniprot_human2.fa, and blasted the LINE1 database against it. Here is what the distribution of data looks like:
 
+![qcov test](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_qcov_test.png)
+![pident test](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_test.png)
+![nident test](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_num_ident_test.png)
 
+The outlier is for coverage plot P26378. The evalue is 9.9.
 
 # Proteomics Pipeline
 
