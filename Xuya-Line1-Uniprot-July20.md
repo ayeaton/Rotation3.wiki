@@ -20,6 +20,7 @@ ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-5908076
 ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     Q658T7  23.077  18      21      1.2
 ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-59080766.1     P11277  27.536  19      20      1.3
 ```
+There are repeated subject proteins(hits) as expected. 
 
 ![percent_ident_init](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_init.png)
 
@@ -29,7 +30,9 @@ ORF1p.FLI-L1.1.chr8:134079684-134080697.-1;ORF1p.FLI-L1.29.chr4:59079753-5908076
 
 It looks like a good cutoff might be around 45 for both percent and number identity, and 65 for query coverage. 
 
-The resulting set of proteins have less than 45 identical matches are less than 45% identical. I had thought about just using a cutoff for percent identity, but for larger proteins a lower percent can still result in large numbers of identical matches. 
+The resulting set of proteins have less than 45 identical matches, are less than 45% identical, and have less than 65% query coverage. I removed 148 unique proteins. 
+
+The proteins represented in these histograms are not unique
 
 ![percent_ident_fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_percent_ident_fin.png)
 ![num_ident-fin](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/hist_num_ident_fin.png)
@@ -42,7 +45,7 @@ The resulting set of proteins have less than 45 identical matches are less than 
 
 Concat the fasta files together
 ```
-cat $pipeline_path/database/filtered_uniprot_human.fa  $pipeline_path/database/crap/proteome.fasta > $pipeline_path/database/proteome_cat.fasta
+cat $pipeline_path/database/filtered_uniprot_human2.fa  $pipeline_path/database/crap/proteome.fasta > $pipeline_path/database/proteome_cat.fasta
 ```
 
 #make each entry one line
