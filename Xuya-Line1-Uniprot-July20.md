@@ -32,6 +32,29 @@ It looks like a good cutoff might be around 45 for both percent and number ident
 
 The resulting set of proteins have less than 45 identical matches, are less than 45% identical, and have less than 65% query coverage. I removed 148 unique proteins of the 933 proteins in the blast result. 
 
+The proteins I removed had values like this:
+```
+Line1	match	number_ident	number_ident	cov	eval
+L1PA16_ORF2	A0A096LP01	46.154	12	2	4.2
+ORF0_196	A0PJY2	54.545	12	28	9.8
+ORF0_405	A4D0V7	47.826	11	30	1.2
+ORF0_462	A4D0V7	47.826	11	30	7
+ORF0_497	A4D0V7	47.826	11	30	7.2
+ORF0_529	A4D0V7	47.826	11	30	9.1
+ORF2p.FLI-L1.47.chr2:165487919-165491743.1	B5MCY1	37.931	11	2	9
+L1PA10_ORF2	B5MCY1	55	11	2	6
+L1PA7_ORF1	C9JCN9	47.368	18	11	2.1
+L1PA8_ORF1	C9JCN9	42.105	16	11	7.4
+L1PA8A_ORF1	C9JCN9	42.5	17	12	1
+L1PREC1_ORF1	C9JCN9	44.737	17	11	2.5
+ORF0_131	O00425	34.615	9	37	4.8
+ORF0_237	O00425	34.615	9	37	7
+ORF0_241	O00425	57.143	8	20	6.4
+ORF0_486	O00425	26.19	11	59	3.2
+ORF0_514	O00425	26.19	11	59	6.6
+ORF0_244	O00602	52.381	11	30	8.7
+```
+
 # Proteomics Pipeline
 
 ## 1.  Create a proteome.fasta file
