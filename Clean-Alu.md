@@ -184,9 +184,11 @@ I run all of the code up to this point on all of the samples I have. Then I crea
 ls *paste_sort.bed > sorted_files.txt
 ```
 
-Great. Now I move to R to [filter](../tree/master/alu_pipeline/filter_output.R) out the Alu that doesn't match a certain criteria. These number are arbitrary. I don't know how to test a good cutoff. For now, the cutoffs are greater than 20 reads, and greater than 15 fold change between the average read within the Alu segment and the average reads in the flanking segments. 
+Great. Now I move to R to [filter](../tree/master/alu_pipeline/filter_output.R) out the Alu that doesn't match a certain criteria.
 
-Then I merge all of these files. I create a text file containing the list of these file names again, and then run this [R script](../tree/master/alu_pipeline/filter_output.R)
+In order to choose a good threshold, I plotted the both the sum of the reads over the alu region and flanking sequences, as well as the reads for each individual sample. 
+
+Then I merge all of these files. I create a text file containing the list of these file names again, and then run this [R script](../tree/master/alu_pipeline/merge_output.R)
 
 Now I have a file with the read counts from Alu. 
 
