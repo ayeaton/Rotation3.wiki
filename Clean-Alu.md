@@ -188,6 +188,10 @@ Great. Now I move to R to [filter](../tree/master/alu_pipeline/filter_output.R) 
 
 In order to choose a good threshold, I plotted the both the sum of the reads over the alu region and flanking sequences, as well as the reads for each individual sample. 
 
+![sum_reads](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/Hist_cutoff_105or104.png)
+
+![ind_reads](https://github.com/ayeaton/Rotation3/blob/master/wiki_images/Hist_cutoff_individual_105or104.png)
+
 Then I merge all of these files. I create a text file containing the list of these file names again, and then run this [R script](../tree/master/alu_pipeline/merge_output.R)
 
 Now I have a file with the read counts from Alu. 
