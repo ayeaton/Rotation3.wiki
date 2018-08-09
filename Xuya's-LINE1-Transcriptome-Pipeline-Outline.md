@@ -5,10 +5,6 @@ I will not be using this pipeline in the end, because of complications with Alu 
 
 Giorgio Dieci has actually created a pipeline to deal with this issue for Alu elements. He has written several papers on it, [here](http://www.mdpi.com/2311-553X/3/1/15), and [here](https://www.ncbi.nlm.nih.gov/pubmed/25550429). I have looked for code relating to his newest method (2017), but I can't find it. I found that he, his collaborator on the 2014 paper, and others, are actively working on a project to study [pan-cancer alu expression](https://www.researchgate.net/project/Pan-Cancer-analysis-of-Alu-retrotransposon-expression). 
 
-I decided to drop the idea of studying Alu as the main focus for my rotation because there is a whole group working on it, and they have a more advanced method now, and the proteomics wouldn't really confer any advantage to a study that I did. 
-
-However, after I saw one of Xuya's talks about her work with LINE1, I became intrigued again, so I will try to use Giorgio Dieci's 2014 method to look at Alu expression in Breast versus Ovarian cancer. Xuya showed that in the transcriptome space, LINE1 ORF1 and ORF2 were at relatively equal levels in Breast. However, in Ovarian, there were significantly more LINE1 ORF2 detected than ORF1. ( If I remember correctly) . This made me question whether there might be an increase in SINE (Alu) activity in Ovarian versus Breast. Alu hijacks LINE1 ORF2 machinery but not ORF1. Though if I remember correctly, in the proteomic space, more ORF2 was detected in breast than in Ovarian. David attributed that to deeper proteomics done on the Breast than in Ovarian. Anyways, I have decided to look at Alu really quickly. That pipeline is on a different page. 
-
 ## These are all Xuya Wang's scripts
 
 **I started with BAM files**
