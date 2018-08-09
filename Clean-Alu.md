@@ -31,7 +31,7 @@ samtools view test.bam | awk '{print length($10)}' | head -1000 | sort -u
 
 ```
 
-They were 75 bp long for the colorectal data. They were 50 paired Breast dagta. It would have been nice if they were longer, but what are you going to do. 
+They were 75 bp long for the colorectal data. They were 50 paired Breast data.
 
 These samples were thankfully both sequenced with paired end reads (not for colorectal). I converted the sorted [bam files to fastq files](../tree/master/alu_pipeline/bamtofastq.sh). 
 
